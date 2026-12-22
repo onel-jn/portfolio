@@ -37,6 +37,7 @@ tick(); setInterval(tick, 15000);
 
 /* ── page transition ── */
 function go(url, { color = '#2a74ea', name = '', x = innerWidth / 2, y = innerHeight / 2, screen } = {}) {
+  if (/^https?:/.test(url) && !url.startsWith(location.origin)) { window.open(url, "_blank", "noopener"); return } // 외부 사이트(실무 작업)는 새 탭
   if (body.classList.contains('leaving')) return;
   const w = $('.wipe');
   w.style.setProperty('--wc', color); w.style.setProperty('--wx', x + 'px'); w.style.setProperty('--wy', y + 'px');

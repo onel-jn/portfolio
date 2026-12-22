@@ -127,8 +127,8 @@ dialog::backdrop{background:rgba(18,18,18,.35);backdrop-filter:blur(2px)}
 .pc .ph{position:relative;display:block;aspect-ratio:1;overflow:hidden}
 .pc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .pc:hover .ph img{transform:scale(1.05)}
-.pc .badge{position:absolute;left:14px;top:14px;z-index:1}
-.pc .add{position:absolute;right:14px;bottom:14px;z-index:1;width:40px;height:40px;background:var(--bg);opacity:0;transform:translateY(8px);transition:.35s var(--ease)}
+.pc .badge{position:absolute;left:14px;top:14px;z-index:1;margin-top:8px}
+.pc .add{position:absolute;right:14px;top:14px;z-index:1;width:40px;height:40px;background:var(--bg);opacity:0;transform:translateY(8px);transition:.35s var(--ease)}
 .pc:hover .add,.pc .add:focus-visible{opacity:1;transform:none}
 @media (hover:none){.pc .add{opacity:1;transform:none}}
 .pc .info{padding:14px 16px 18px;display:grid;gap:2px}
@@ -273,7 +273,8 @@ dialog::backdrop{background:rgba(18,18,18,.35);backdrop-filter:blur(2px)}
 
 /* ───────── PRODUCT (Typology / HAAN 레퍼런스) ───────── */
 .pd{display:grid;grid-template-columns:1.05fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.gal{position:relative;border-right:1px solid var(--line);background:var(--bg)}
+.gal{border-right:1px solid var(--line);background:var(--bg)}
+.gal-stage{position:relative}
 .gal-main{position:relative;aspect-ratio:1;overflow:hidden}
 .gal-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s var(--ease),transform 1.2s var(--ease);transform:scale(1.03)}
 .gal-main img.on{opacity:1;transform:none}
@@ -375,8 +376,8 @@ details.ac .body a{text-decoration:underline;text-underline-offset:3px}
   body{font-size:14px}
   .logo{font-size:19px}
   .hero{height:auto;min-height:0;aspect-ratio:auto;padding-bottom:0}
-  .hero{height:calc(100svh - var(--head) - 34px);min-height:560px;max-height:760px}
-  .h-word{top:38%;font-size:clamp(56px,19vw,110px);flex-direction:column;align-items:center;gap:0;line-height:.86}
+  .hero{height:calc(100svh - var(--head) - 34px);min-height:540px;max-height:680px}
+  .h-word{top:35%;font-size:clamp(56px,19vw,110px);flex-direction:column;align-items:center;gap:0;line-height:.86}
   .h-bag{height:auto;width:min(84vw,420px)}
   .h-look,.h-left{display:none}
   .h-ctrl{bottom:76px}

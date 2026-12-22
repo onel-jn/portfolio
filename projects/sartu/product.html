@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRODUCT — SARTU 리뉴얼 시안</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="product">
+<main id="main">
+  <p class="crumb mx page-head" id="crumb"></p>
+  <section class="pd" aria-label="상품 정보">
+    <div class="gal">
+      <div class="gal-main"></div>
+      <p class="gal-count"></p>
+      <div class="gal-nav">
+        <button class="rnd gal-prev" aria-label="이전 이미지"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6"/></svg></button>
+        <button class="rnd gal-next" aria-label="다음 이미지"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6"/></svg></button>
+      </div>
+      <div class="thumbs"></div>
+    </div>
+    <div class="pi"></div>
+  </section>
+
+  <section class="acc" aria-label="상품 상세">
+    <div id="details"></div>
+    <div id="care"></div>
+  </section>
+  <details class="ac" open><summary>REVIEWS <span class="num" style="margin-left:auto;margin-right:14px">★ 4.9 (478)</span></summary>
+    <div class="body">
+      <p><b>“매일 들어도 질리지 않아요”</b> — 형태가 무너지지 않으면서도 가볍고, 수납이 넉넉해서 출근용으로 잘 쓰고 있어요.</p><br>
+      <p><b>“사진보다 실물이 더 고급스러워요”</b> — 가죽 질감이 부드럽고 지퍼 장식이 포인트예요. 선물용으로도 만족했습니다.</p><br>
+      <p style="color:var(--sub);font-size:13px">* 리뷰 내용은 시안용 예시 문구입니다.</p>
+    </div></details>
+  <details class="ac"><summary>SHIPPING &amp; RETURN</summary>
+    <div class="body">
+      <p>5만 원 이상 구매 시 무료 배송되며, 결제 완료 후 영업일 기준 1~3일 내 출고됩니다. 예약 상품은 상품명에 표기된 출고일에 맞춰 순차 발송됩니다.</p><br>
+      <p>상품 수령 후 7일 이내 교환·반품을 신청할 수 있으며, 사용 흔적이 있거나 택이 제거된 상품은 교환·반품이 어렵습니다.</p>
+    </div></details>
+
+  <section class="sec mx" aria-labelledby="like-t">
+    <div class="shead"><h2 class="mid" id="like-t">You may <span class="serif">also like</span></h2><a class="btn line" href="shop.html"><b>SHOP ALL</b><i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7"/></svg></i></a></div>
+    <div class="grid like" id="like"></div>
+  </section>
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>

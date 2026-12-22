@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SARTU 사르투 — 리뉴얼 시안</title>
+<meta name="description" content="가방 브랜드 사르투(SARTU) 공식몰 리뉴얼 포트폴리오 시안">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<main id="main">
+
+  <!-- main1 : 메인 비주얼 슬라이드 -->
+  <section class="hero" aria-roledescription="carousel" aria-label="메인 비주얼">
+    <nav class="h-left" aria-label="바로가기"><a href="shop.html">Shop all</a><a href="shop.html?t=NEW">New in</a><a href="shop.html?t=BEST">Best seller</a><a href="about.html">About</a></nav>
+    <div class="h-ctrl">
+      <button class="rnd h-prev" aria-label="이전 슬라이드"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6"/></svg></button>
+      <p class="h-count" aria-live="polite"><b>01</b><span>03</span></p>
+      <button class="rnd h-next" aria-label="다음 슬라이드"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6"/></svg></button>
+    </div>
+    <div class="h-prog"><i></i></div>
+  </section>
+
+  <!-- main_product1 : SARTU HOLIDAY -->
+  <section class="sec mx" id="hol" aria-labelledby="hol-t">
+    <div class="shead hol-head">
+      <div class="left">
+        <div class="row"><span class="tag sm solid">~ 12.31</span><span class="tag sm sale">UP TO 37%</span></div>
+        <h2 class="big" id="hol-t">Holiday<sup>(09)</sup></h2>
+      </div>
+      <p class="lead">한 해를 함께한 사람에게, 오래 곁에 머물 가방을. 사르투 홀리데이 셀렉션을 최대 37% 혜택으로 만나보세요.</p>
+    </div>
+    <div class="shelf-wrap">
+      <div class="shelf" tabindex="0" aria-label="홀리데이 상품 목록, 좌우로 스크롤"></div>
+      <div class="shelf-ctrl">
+        <button class="rnd" aria-label="이전 상품"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6"/></svg></button>
+        <button class="rnd" aria-label="다음 상품"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6"/></svg></button>
+        <div class="shelf-bar"><i></i></div>
+        <a class="btn line" href="shop.html?t=sale"><b>VIEW ALL</b><i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7"/></svg></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- main2 : NEW IN / BEST SELLER -->
+  <section class="sec mx" id="picks" aria-labelledby="picks-t">
+    <div class="intro">
+      <h2 class="big" id="picks-t">Daily<br><span class="serif">objects</span></h2>
+      <div>
+        <p class="lead rv">기교를 덜어낸 실루엣, 오래 써도 질리지 않는 가죽. 매일 손이 가는 사르투의 신상품과 베스트셀러.</p>
+        <a class="btn rv" href="shop.html"><b>SHOP ALL</b><i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7"/></svg></i></a>
+      </div>
+    </div>
+    <div class="cards"></div>
+  </section>
+
+  <!-- ARCHIVE / COLLECTION -->
+  <section class="sec mx" id="collection" aria-labelledby="coll-t">
+    <div class="shead">
+      <h2 class="mid" id="coll-t">Winter archive <span class="serif">( 2026 )</span></h2>
+      <span class="label">LOOKBOOK — 05</span>
+    </div>
+    <ul class="coll-list"></ul>
+    <p class="coll-line rv">The shape of a bag begins<br>where its pattern begins.</p>
+  </section>
+
+  <!-- main3 : ABOUT -->
+  <section class="sec enter" aria-labelledby="enter-t">
+    <span class="side l">( Basque )</span><span class="side r">sartu — to enter</span>
+    <h2 class="sr" id="enter-t">ABOUT SARTU</h2>
+    <p class="enter-word" aria-hidden="true">ENTER</p>
+    <div class="paren" aria-hidden="true"><span class="ast">*</span><span>(</span><figure><img src="images/pc_pg06.jpg" alt="" loading="lazy"></figure><span>)</span></div>
+    <p class="enter-word" aria-hidden="true">SARTU</p>
+    <p class="lead mx">스페인 바스크어로 ‘들어가다’. 사르투는 비울수록 채워지는 삶을 위해, 여백으로 들어가는 문을 만듭니다.</p>
+    <a class="btn" href="about.html"><b>ABOUT SARTU</b><i><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7"/></svg></i></a>
+  </section>
+
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>

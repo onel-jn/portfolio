@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>나의 히어로 아카데미아 | 비공식 포트폴리오 콘셉트</title>
+<meta name="description" content="TV 애니메이션 나의 히어로 아카데미아를 소개하는 비공식 포트폴리오 콘셉트 페이지">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  이미지 넣는 법: images 폴더에 아래 이름으로 저장하면 자동으로 표시됩니다. (jpg, png, webp)
+  key-visual            메인 비주얼 (가로형 16:9 권장)
+  character-1 ~ 6       인물 (세로형 4:5 권장)
+  movie-1 ~ 5           극장판 포스터 (2:3 권장)
+  gallery-1 ~ 6         갤러리 (한 장이라도 있으면 섹션이 나타납니다)
+-->
+<a class="skip" href="#story">본문으로 건너뛰기</a>
+
+<header class="bar">
+  <a class="brand" href="#top">나의 히어로 아카데미아</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">메뉴</button>
+  <nav id="menu" aria-label="주요 메뉴">
+    <a href="#story">작품 소개</a>
+    <a href="#play">개성 체험</a>
+    <a href="#people">인물</a>
+    <a href="#seasons">시즌</a>
+    <a href="#guide">보는 순서</a>
+    <a href="#movies">극장판</a>
+    <a href="#news">소식</a>
+    <a href="#staff">제작진</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero-wrap" id="top">
+<section class="hero" data-theme="0">
+  <canvas aria-hidden="true"></canvas>
+  <h1 aria-label="나의 히어로 아카데미아">
+    <span class="line" aria-hidden="true">나의</span>
+    <span class="line" aria-hidden="true">히어로</span>
+    <span class="line" aria-hidden="true">아카데미아</span>
+  </h1>
+  <div class="hero-foot">
+    <p>무개성으로 태어난 소년이 최고의 히어로가 되기까지. 170화로 완결된 TV 시리즈가 새 극장판으로 이어집니다.</p>
+    <button class="charge"><span>길게 눌러 힘 모으기</span></button>
+  </div>
+</section>
+</div>
+
+<section class="story" id="story">
+  <h2>작품 소개</h2>
+  <p class="big">인구 대부분이 ‘개성’이라는 초능력을 지닌 사회. 미도리야 이즈쿠에게는 그것이 없었습니다.</p>
+  <div class="cols">
+    <p>동경하던 넘버원 히어로 올마이트와의 만남이 모든 것을 바꿉니다. 이즈쿠는 그의 힘을 이어받고, 히어로를 길러내는 명문 유에이 고교에 들어갑니다.</p>
+    <p>1학년 A반 친구들과 겨루고 부딪치며 성장하는 동안, 사회를 무너뜨리려는 빌런의 그림자도 짙어집니다. 히어로란 무엇인지, 시리즈는 끝까지 그 질문을 붙듭니다.</p>
+  </div>
+</section>
+
+<figure class="key" data-img="key-visual" data-alt="나의 히어로 아카데미아 메인 비주얼" hidden></figure>
+
+<section class="play" id="play" data-mode="0">
+  <canvas aria-hidden="true"></canvas>
+  <div class="play-top">
+    <h2>개성 체험</h2>
+    <div class="modes" role="group" aria-label="개성 선택">
+      <button aria-pressed="true">폭파</button><button aria-pressed="false">무중력</button><button aria-pressed="false">반랭반열</button>
+    </div>
+  </div>
+  <div class="play-foot">
+    <p></p>
+    <button class="act"></button>
+    <label class="edge" hidden>경계 옮기기<input type="range" min="0" max="100" value="50"></label>
+  </div>
+</section>
+
+<section class="people" id="people">
+  <div class="portrait"></div>
+  <div class="cast">
+    <h2>인물</h2>
+    <div class="names" role="group" aria-label="인물 선택"></div>
+    <div class="bio" aria-live="polite"><p class="b-text"></p><p class="b-meta"></p></div>
+  </div>
+</section>
+
+<section class="seasons pin" id="seasons">
+<div class="stage">
+  <div class="head"><div><h2>여덟 시즌, 170화</h2>
+  <p class="hint">막대 하나가 한 화입니다. 시즌을 눌러 볼 수도 있습니다.</p></div><p class="count" aria-hidden="true"><b>0</b>화</p></div>
+  <div class="strip" role="group" aria-label="시즌 선택"></div>
+  <div class="detail">
+    <h3></h3>
+    <p class="desc"></p>
+    <dl><div><dt>방영</dt><dd class="air"></dd></div><div><dt>회차</dt><dd class="eps"></dd></div></dl>
+  </div>
+</div>
+</section>
+
+<section class="guide" id="guide">
+  <div class="ask">
+    <h2>어디부터 볼까</h2>
+    <div class="picks" role="group" aria-label="보는 방식 선택"></div>
+  </div>
+  <div class="route" aria-live="polite"><ol></ol><p></p></div>
+</section>
+
+<section class="movies pin" id="movies">
+<div class="stage">
+  <h2>극장판 다섯 편</h2>
+  <ol class="reel"></ol>
+</div>
+</section>
+
+<section class="gallery" id="gallery" hidden>
+  <h2>갤러리</h2>
+  <div class="grid"></div>
+</section>
+
+<section class="news" id="news">
+  <h2>소식</h2>
+  <div class="news-body">
+    <a class="lead" href="https://heroaca-movie.com/" target="_blank" rel="noopener">
+      <time datetime="2026-12-19">2026년 12월 19일</time>
+      <strong>완전 신작 극장판 제작 결정</strong>
+      <span>점프 페스타 2027 무대에서 공개됐습니다. 원작자 호리코시 코헤이가 처음으로 제작 총지휘를 맡고, 나가사키 켄지 감독이 연출합니다.</span>
+    </a>
+    <ul>
+      <li><time datetime="2026-12-16">12월 16일</time><span>10주년 기념 월간 굿즈, 다음 라인업 공개</span></li>
+      <li><time datetime="2026-12-14">12월 14일</time><span>J리그 컬래버레이션 발표</span></li>
+      <li><time datetime="2026-12-11">12월 11일</time><span>요미우리랜드 컬래버레이션 발표</span></li>
+      <li><time datetime="2026-12-05">12월 5일</time><span>TV 시리즈 최종화 동시 시청 이벤트 안내</span></li>
+    </ul>
+    <a class="more" href="https://heroaca.com/" target="_blank" rel="noopener">공식 사이트에서 전체 소식 보기</a>
+  </div>
+</section>
+
+<section class="staff" id="staff">
+  <h2>제작진</h2>
+  <dl>
+    <div><dt>원작</dt><dd>호리코시 코헤이</dd></div>
+    <div><dt>감독</dt><dd>나가사키 켄지, 무카이 마사히로, 나카야마 나오미</dd></div>
+    <div><dt>시리즈 구성</dt><dd>쿠로다 요스케</dd></div>
+    <div><dt>캐릭터 디자인</dt><dd>우마코시 요시히코</dd></div>
+    <div><dt>음악</dt><dd>하야시 유우키</dd></div>
+    <div><dt>애니메이션 제작</dt><dd>본즈</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer>
+  <p>이 페이지는 포트폴리오용으로 제작한 비공식 콘셉트이며, 권리사와 공식 제휴 관계가 없습니다.</p>
+  <p>작품의 권리는 호리코시 코헤이/슈에이샤, 나의 히어로 아카데미아 제작위원회에 있습니다.</p>
+  <a href="https://heroaca.com/" target="_blank" rel="noopener">일본 공식 사이트</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

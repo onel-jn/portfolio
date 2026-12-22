@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>브랜드 스토리 | 설화수</title>
+<meta name="description" content="1932년 동백기름에서 시작해 60년 인삼과학으로 이어진 설화수의 이야기.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="brand">
+<main id="main">
+  <section class="b-hero">
+    <img src="assets/img/serum-line.jpg" alt="주홍빛 배경 앞에 나란히 선 윤조에센스">
+    <div><h1>시간으로 빚어내는<br>아름다움</h1><p>1932년부터, 설화수</p></div>
+  </section>
+
+  <section class="b-sec b-two b-phil">
+    <img src="assets/img/trio.jpg" alt="자음생크림을 든 세 모델">
+    <div><div><h2 class="big">피부가 스스로<br>살아나는 힘, 자생력</h2>
+      <p class="lead">설화수는 그 힘을 인삼에서 찾아 왔습니다. 좋은 원료를 고르고, 숙성될 때까지 기다리고, 과학으로 증명합니다. 우리는 이것을 홀리스틱 뷰티라 부릅니다.</p></div>
+      <img class="sub" src="assets/img/face-close.jpg" alt="에센스를 바른 볼에 손끝을 댄 모델" loading="lazy"></div>
+  </section>
+
+  <section class="b-hist" aria-labelledby="hh">
+    <div class="top"><div class="pic" id="ph"></div>
+      <div class="txt"><h2 id="hh">동백기름 한 병에서 시작했습니다</h2><div aria-live="polite"><div class="yr" id="y"></div><h3 id="yt"></h3><p id="yd"></p></div></div></div>
+    <ol id="yr"></ol>
+  </section>
+
+  <section class="b-ing">
+    <img src="assets/img/orbs.jpg" alt="" loading="lazy">
+    <div><h2 class="big">오래 연구한<br>다섯 가지 원료</h2>
+      <dl class="b-list">
+        <div><dt>진세노믹스™</dt><dd>바이오 기술로 농축한 희귀 인삼 사포닌</dd></div>
+        <div><dt>진생펩타이드™</dt><dd>인삼 추출 펩타이드와 다섯 펩타이드의 조합</dd></div>
+        <div><dt>림파낙스™</dt><dd>500시간 자연 숙성한 발효인삼 추출물</dd></div>
+        <div><dt>진생베리SR™</dt><dd>인삼 열매에서 찾은 원료</dd></div>
+        <div><dt>자음단®</dt><dd>작약, 연자육, 옥죽, 백합, 지황</dd></div>
+      </dl></div>
+  </section>
+
+  <section class="b-sec">
+    <div class="head"><h2 class="big">연구가 담긴 제품</h2><a class="tl" href="index.html#shelf" data-ar>전체 제품</a></div>
+    <ul class="b-goods" id="goods"></ul>
+  </section>
+
+  <section class="b-sec b-house">
+    <div class="b-visit">
+      <picture><source media="(max-width:760px)" srcset="assets/img/bukchon-m.jpg"><img src="assets/img/bukchon.jpg" alt="기와지붕과 통유리창이 있는 북촌 플래그십 스토어 외관" loading="lazy"></picture>
+      <img src="assets/img/gift-engrave.jpg" alt="플래그십 스토어 인그레이빙 서비스 안내 카드와 윤조에센스" loading="lazy">
+    </div>
+    <div class="b-two"><div><h2 class="big">북촌, 설화수의 집</h2><p class="lead" style="margin-top:10px">인그레이빙 서비스와 인삼 클래스, 50분 도슨트 투어를 만나 보세요.</p></div>
+      <dl><dt>주소</dt><dd>서울시 종로구 북촌로 47</dd><dt>시간</dt><dd>10:00~19:00, 매주 월요일 휴무</dd><dt>전화</dt><dd>02-762-5743</dd></dl></div>
+  </section>
+</main>
+<script src="assets/site.js"></script>
+<script>
+$$('[data-ar]').forEach(a => a.insertAdjacentHTML('beforeend', AR));
+$('#goods').innerHTML = ['cream', 'serum', 'ampmask', 'mist'].map(k => card(byId(k))).join('');
+const Y = [
+  [1932, '설화수의 시작', '윤독정 여사의 동백기름', 'gift-hands'],
+  [1954, '인삼 연구의 시작', '국내 최초의 화장품 연구실 설립', 'gift-tie'],
+  [1966, 'ABC 인삼크림 출시', '최초의 인삼 화장품', 'orbs-m'],
+  [1973, 'K-뷰티의 시작', '진생삼미 해외 수출', 'bojagi'],
+  [1997, '윤조에센스 출시', '최초의 퍼스트 에센스', 'serum-top'],
+  [2021, '설화수의 집', '북촌 플래그십 스토어 오픈', 'bukchon-m'],
+  [2022, '설화, 다시 피어나다', 'SULWHASOO REBLOOM', 'gift-stack'],
+  [2024, '왕실문화유산과 함께', '반화 복제와 활용을 지원하는 협약 체결', 'gift-wrap'],
+  [2025, '피부 장수 연구', '존스홉킨스 의과대학 피부과와 공동 연구 프로그램 출범', 'face-serum'],
+  [2026, '인삼과학 60주년', '반화 전시, 일본과 영국 시장 진출', 'cream-stage']];
+$('#ph').innerHTML = Y.map(y => `<img src="${IMG + y[3]}.jpg" alt="">`).join('');
+$('#yr').innerHTML = Y.map(y => `<li><button>${y[0]}</button></li>`).join('');
+const yb = $$('#yr button');
+function pickYear(i) {
+  yb.forEach((b, k) => b.ariaPressed = String(k === i));
+  $$('#ph img').forEach((m, k) => m.classList.toggle('on', k === i));
+  $('#y').textContent = Y[i][0]; $('#yt').textContent = Y[i][1]; $('#yd').textContent = Y[i][2];
+}
+yb.forEach((b, i) => b.onclick = () => pickYear(i));
+pickYear(0);
+</script>
+</body>
+</html>

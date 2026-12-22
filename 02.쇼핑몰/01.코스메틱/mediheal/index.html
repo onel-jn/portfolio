@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>메디힐 브랜드 홈페이지 리뉴얼 시안</title>
+<meta name="description" content="메디힐 브랜드 홈페이지 리뉴얼 포트폴리오 시안">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20S4 15.2 4 9.4A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.4C20 15.2 12 20 12 20Z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8.5h14l-1 11.5H6L5 8.5Z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-go" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+</svg>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<p class="notice">포트폴리오용 리뉴얼 시안입니다. 메디힐 공식 홈페이지가 아니며 실제 주문은 되지 않습니다.</p>
+
+<header class="head">
+  <a class="logo" href="#top" aria-label="메디힐 홈">MEDIHEAL</a>
+  <nav class="nav" id="nav" aria-label="주 메뉴">
+    <a href="#best">베스트</a><a href="#ingredient">성분</a><a href="#mask">마스크</a><a href="#event">기획전</a><a href="#pad">네모 패드</a><a href="#routine">루틴</a><a href="#brand">브랜드</a>
+  </nav>
+  <div class="tools">
+    <button class="ic" data-open="search" aria-label="제품 검색"><svg><use href="#i-search"/></svg></button>
+    <button class="ic" data-open="cart" aria-label="장바구니"><svg><use href="#i-bag"/></svg><b class="count" id="count" hidden>0</b></button>
+    <a class="btn small wide-only" href="#ingredient">내 성분 찾기</a>
+    <button class="ic menu" id="menu" aria-label="메뉴" aria-expanded="false" aria-controls="nav"><svg><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-roledescription="슬라이드" aria-label="주요 소식">
+  <article class="slide lab on">
+    <img class="bg" src="images/web/hero-lab.webp" alt="실험 가운을 입은 모델이 파란색 히알루론산 패드를 들고 있는 화보" fetchpriority="high">
+    <div class="copy"><h1>속부터 차오르는<br>수분을 연구합니다</h1><p>히알루론산 속보습 패드 100매.<br>닦고, 붙이고, 하루를 시작하세요.</p></div>
+  </article>
+  <article class="slide set" inert>
+    <img class="bg" src="images/web/brand-set.webp" alt="트레이 위에 놓인 마데카소사이드 세럼, 선세럼, 크림, 패드" loading="lazy">
+    <div class="copy"><h2>흔적 케어에 필요한<br>네 가지 도구</h2><p>패드로 정돈하고 세럼과 크림으로 채운 뒤,<br>아침에는 선세럼으로 마무리합니다.</p></div>
+  </article>
+  <article class="slide sky" inert>
+    <img class="bg" src="images/web/sky.webp" alt="" loading="lazy">
+    <div class="float3" aria-hidden="true"><img src="images/web/hyper-collagen-cut.webp" alt=""><img src="images/web/hyper-madeca-cut.webp" alt=""><img src="images/web/hyper-hyaluron-cut.webp" alt=""></div>
+    <div class="copy"><h2>투명해질 때까지<br>붙이고 쉬세요</h2><p>하이퍼 마스크 3종.<br>성분이 스며들수록 시트가 투명해집니다.</p></div>
+  </article>
+  <div class="hcard glass" id="hcard"></div>
+  <div class="hnav"><button id="hprev" aria-label="이전 슬라이드"><svg><use href="#i-prev"/></svg></button><span id="hnum" aria-live="polite">1 / 3</span><button id="hnext" aria-label="다음 슬라이드"><svg><use href="#i-next"/></svg></button></div>
+</section>
+
+<section class="cats" aria-label="제품 종류">
+  <a href="#best" data-cat="mask" class="c1"><span>마스크</span><i><svg><use href="#i-go"/></svg></i><img src="images/web/mask-madeca-cut.webp" alt="" loading="lazy"></a>
+  <a href="#best" data-cat="pad" class="c2"><span>토너 패드</span><i><svg><use href="#i-go"/></svg></i><img src="images/web/pad-hyaluron-cut.webp" alt="" loading="lazy"></a>
+  <a href="#best" data-cat="care" class="c3"><span>크림·선케어</span><i><svg><use href="#i-go"/></svg></i><img src="images/web/sun-pdrn-cut.webp" alt="" loading="lazy"></a>
+  <a href="#best" data-cat="patch" class="c4"><span>패치</span><i><svg><use href="#i-go"/></svg></i><img src="images/web/patch-vitac-cut.webp" alt="" loading="lazy"></a>
+</section>
+
+<section class="best wrap" id="best">
+  <div class="sec-head"><h2>베스트 제품</h2>
+    <div class="tabs" id="tabs" role="group" aria-label="제품 종류로 거르기">
+      <button data-cat="all" aria-pressed="true">전체</button><button data-cat="mask" aria-pressed="false">마스크</button><button data-cat="pad" aria-pressed="false">패드</button><button data-cat="care" aria-pressed="false">크림·선케어</button><button data-cat="patch" aria-pressed="false">패치</button>
+    </div></div>
+  <ul class="grid" id="grid"></ul>
+  <div class="more"><button class="btn line" id="more">제품 모두 보기</button><p>가격은 시안용 예시입니다.</p></div>
+</section>
+
+<section class="stage" id="ingredient" aria-labelledby="st-h">
+  <div class="st-top"><h2 id="st-h">오늘 피부에 맞는 성분</h2><div class="chips" id="chips" role="group" aria-label="성분 선택"></div></div>
+  <div class="st-mid"><p class="word" id="word" aria-hidden="true"><span></span></p><div class="st-prod" id="stprod"></div></div>
+  <div class="st-bot"><div id="stmsg" aria-live="polite"></div><div class="stcard glass" id="stcard"></div></div>
+</section>
+
+<section class="duo" id="mask" aria-labelledby="mk-h">
+  <h2 id="mk-h" class="wrap">오늘 밤엔 어떤 마스크를 붙일까요</h2>
+  <div class="duo-g">
+    <article class="du d1"><div class="dt"><h3>매일 가볍게,<br>에센셜 마스크</h3><p>고민에 맞춰 성분을 골라 쓰는 시트 마스크</p></div>
+      <div class="fan"><button data-product="mask-teatree" aria-label="티트리 에센셜 마스크 자세히 보기"><img src="images/web/mask-teatree-cut.webp" alt="" loading="lazy"></button><button data-product="mask-madeca" aria-label="마데카소사이드 에센셜 마스크 자세히 보기"><img src="images/web/mask-madeca-cut.webp" alt="" loading="lazy"></button><button data-product="mask-pdrn" aria-label="로즈 피디알엔 에센셜 마스크 자세히 보기"><img src="images/web/mask-pdrn-cut.webp" alt="" loading="lazy"></button><button data-product="mask-ceramide" aria-label="세라마이드 에센셜 마스크 자세히 보기"><img src="images/web/mask-ceramide-cut.webp" alt="" loading="lazy"></button></div></article>
+    <article class="du d2"><div class="dt"><h3>느긋한 날엔,<br>하이퍼 마스크</h3><p>스며들수록 투명해지는 밀착 겔 마스크</p></div>
+      <div class="fan three"><button data-product="hyper-collagen" aria-label="하이퍼 콜라겐 마스크 자세히 보기"><img src="images/web/hyper-collagen-cut.webp" alt="" loading="lazy"></button><button data-product="hyper-madeca" aria-label="하이퍼 마데카소사이드 마스크 자세히 보기"><img src="images/web/hyper-madeca-cut.webp" alt="" loading="lazy"></button><button data-product="hyper-hyaluron" aria-label="하이퍼 히알루론산 마스크 자세히 보기"><img src="images/web/hyper-hyaluron-cut.webp" alt="" loading="lazy"></button></div></article>
+  </div>
+</section>
+
+<section class="event" id="event" aria-labelledby="ev-h">
+  <div class="sec-head wrap"><h2 id="ev-h">기획전</h2><div class="arrows"><button id="eprev" aria-label="이전 기획전"><svg><use href="#i-prev"/></svg></button><button id="enext" aria-label="다음 기획전"><svg><use href="#i-next"/></svg></button></div></div>
+  <div class="track" id="track"><div class="belt" id="belt">
+    <article class="ev e1"><img src="images/web/sun-event.webp" alt="야구 유니폼을 입은 모델이 커다란 선세럼 모형을 안고 걷는 모습" loading="lazy"><div><h3>경기는 길고<br>햇빛은 강하니까</h3><p>마데카소사이드 수분 선세럼 SPF50+ PA++++</p><button class="btn" data-product="sun-madeca">선세럼 보기</button></div></article>
+    <article class="ev e2"><picture><source media="(max-width:760px)" srcset="images/web/lab-04-m.webp"><img src="images/web/lab-04.webp" alt="현미경에 손을 얹고 윙크하는 모델 화보" loading="lazy"></picture><div><h3>메디힐 연구실에서<br>고른 패드 다섯</h3><p>피부 고민별 네모 패드를 한자리에</p><a class="btn" href="#pad">패드 보기</a></div></article>
+    <article class="ev e3 dark"><img src="images/web/brand-pad.webp" alt="집게로 패드를 꺼내는 장면과 마데카소사이드 세럼" loading="lazy"><div><h3>마데카소사이드<br>흔적 케어 라인</h3><p>마스크부터 선세럼까지 같은 성분으로</p><button class="btn white" data-ing="madeca">마데카소사이드 보기</button></div></article>
+  </div></div>
+</section>
+
+<section class="padsky" id="pad" aria-labelledby="pd-h">
+  <img class="bg" src="images/web/sky.webp" alt="" loading="lazy">
+  <div class="fl" id="fl"></div>
+  <div class="ptxt">
+    <h2 id="pd-h">네모라서<br>볼에 딱 맞는 패드</h2>
+    <dl><div><dt>닦아낼 때</dt><dd>세안 뒤 얼굴 안쪽에서 바깥쪽으로 가볍게 닦습니다.</dd></div><div><dt>붙일 때</dt><dd>건조한 볼이나 이마에 올려 두었다가 떼어냅니다.</dd></div></dl>
+    <p class="hint">떠 있는 패드를 누르면 제품을 볼 수 있어요.</p>
+  </div>
+</section>
+
+<section class="routine" id="routine" data-time="am" aria-labelledby="rt-h">
+  <img class="rt-photo" src="images/web/lab-03.webp" alt="현미경 앞에서 턱을 괴고 있는 모델 화보" loading="lazy">
+  <div class="rt-body">
+    <div class="rt-head"><h2 id="rt-h">하루 두 번,<br>세 단계면 충분해요</h2>
+      <div class="rt-tg" role="group" aria-label="루틴 시간대"><button data-time="am" aria-pressed="true">아침</button><button data-time="pm" aria-pressed="false">저녁</button></div></div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section class="brand" id="brand" aria-labelledby="br-h">
+  <div class="mission wrap"><h2 id="br-h">브랜드 미션</h2><div><p>피부를 피부답게. 메디힐은 피부 전문가의 임상 경험에서 출발해, 자극을 줄이고 필요한 성분을 제대로 전하는 방법을 연구합니다.</p></div></div>
+  <div class="bgrid">
+    <figure class="b1"><img src="images/web/brand-coat.webp" alt="메디힐 라벨이 붙은 연구 가운" loading="lazy"><figcaption><h3>가운을 입은 마음으로</h3><p>마스크팩을 연구하던 경험을 스킨케어 전체로 넓혔습니다.</p></figcaption></figure>
+    <figure class="b2"><img src="images/web/lab-01.webp" alt="돋보기로 패드를 들여다보는 모델 화보" loading="lazy"></figure>
+    <div class="b3"><h3>확인하고 내놓습니다</h3><p>피부과 자극 테스트를 거친 저자극 제품을 만듭니다.</p></div>
+    <div class="b4"><h3>포장도 가볍게</h3><p>단상자에 콩기름 잉크와 재생 가능한 종이를 사용합니다.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p class="fword" aria-hidden="true">MEDIHEAL</p>
+  <div class="fcols">
+    <p class="fnote">이 페이지는 개인 포트폴리오로 만든 비공식 리뉴얼 시안입니다. 제품 사진과 상표의 권리는 메디힐과 각 권리자에게 있습니다. 가격은 예시이며 주문과 결제는 연결되어 있지 않습니다.</p>
+    <nav aria-label="제품"><h3>제품</h3><a href="#best" data-cat="mask">마스크</a><a href="#best" data-cat="pad">토너 패드</a><a href="#best" data-cat="care">크림·선케어</a><a href="#best" data-cat="patch">패치</a></nav>
+    <nav aria-label="둘러보기"><h3>둘러보기</h3><a href="#ingredient">성분 찾기</a><a href="#event">기획전</a><a href="#pad">네모 패드</a><a href="#brand">브랜드 미션</a></nav>
+    <a class="totop" href="#top" aria-label="맨 위로"><svg><use href="#i-up"/></svg></a>
+  </div>
+</footer>
+
+<dialog id="search" class="dlg" aria-label="제품 검색"><div class="dh"><input id="q" type="search" placeholder="제품이나 성분 이름" aria-label="제품이나 성분 이름"><button class="ic" data-close aria-label="닫기"><svg><use href="#i-x"/></svg></button></div><ul id="qres" class="rows"></ul></dialog>
+<dialog id="cart" class="dlg drawer" aria-labelledby="ct-h"><div class="dh"><h2 id="ct-h">장바구니</h2><button class="ic" data-close aria-label="닫기"><svg><use href="#i-x"/></svg></button></div><ul id="clist" class="rows"></ul><div class="csum" id="csum"></div></dialog>
+<dialog id="detail" class="dlg detail" aria-labelledby="dt-h"><button class="ic x" data-close aria-label="닫기"><svg><use href="#i-x"/></svg></button><div id="dt"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<dialog id="pf-notice" class="dlg pf-notice" aria-labelledby="pf-h">
+  <p class="pf-tag">Portfolio</p>
+  <h2 id="pf-h">포트폴리오용 리뉴얼 페이지입니다</h2>
+  <p class="pf-txt">이 사이트는 메디힐 공식 홈페이지가 아닌, 개인 포트폴리오 목적으로 제작한 리뉴얼 시안입니다. 주문·결제·로그인 등 실제 기능은 동작하지 않습니다.</p>
+  <div class="pf-foot"><label><input type="checkbox" id="pf-day"> 오늘 하루 보지 않기</label><button class="btn" data-close>확인</button></div>
+</dialog>
+<script src="js/main.js"></script>
+</body>
+</html>

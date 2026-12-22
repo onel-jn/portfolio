@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>설화수 Sulwhasoo</title>
+<meta name="description" content="60년 인삼과학으로 피부 자생력을 깨우는 설화수. 자음생크림, 윤조에센스와 홀리데이 기프트를 만나보세요.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="home">
+<main id="main">
+  <section class="hero frame" aria-roledescription="carousel" aria-label="주요 소식">
+    <div id="slides"></div>
+    <div class="notch br"><div class="ctl">
+      <span class="n"><b id="cur">1</b> / <span id="all"></span></span>
+      <button class="rnd" id="pp" aria-label="자동 재생 멈춤"></button>
+      <button class="rnd" id="nx" aria-label="다음 슬라이드"></button>
+      <a class="btn" id="go" href="product.html">자세히 보기</a>
+    </div></div>
+  </section>
+
+  <section class="pick" aria-labelledby="pk">
+    <h2 class="sr" id="pk">피부 고민으로 고르기</h2>
+    <div class="stage"><div class="ch" aria-hidden="true"><span></span><span></span></div><div id="its"></div></div>
+    <div class="info"><button class="rnd" id="pl" aria-label="이전 제품"></button><div aria-live="polite"><h3></h3><p></p></div><button class="rnd" id="pr" aria-label="다음 제품"></button></div>
+  </section>
+
+  <section class="sec" id="shelf">
+    <div class="head"><h2 class="big">설화수 추천</h2><div class="pills" id="tags" role="group" aria-label="제품 분류"></div></div>
+    <ul class="shelf" tabindex="0" aria-label="제품 목록"></ul>
+  </section>
+
+  <section class="sec season">
+    <div class="frame"><img src="assets/img/season.jpg" alt="자음생크림 리치를 곁에 두고 여윤팩을 손등에 덜어내는 모습" loading="lazy"></div>
+    <div class="r"><div><h2 class="big">이중 탄력 루틴</h2><p class="lead" style="margin-top:12px">쌀쌀한 날씨에는 피부 탄력이 무너지기 쉽습니다. 크림으로 채우고 팩으로 감싸, 자는 동안에도 탄탄한 컨디션을 지키세요.</p></div>
+      <div class="rows" id="season"></div></div>
+  </section>
+
+  <section class="sci frame">
+    <img src="assets/img/orbs.jpg" alt="" loading="lazy">
+    <h2 class="big">1966년부터<br>인삼만 60년</h2>
+    <div class="cs">
+      <div class="glass"><h3>진세노믹스™</h3><p>인삼 1,000g에서 1g만 얻는 희귀 사포닌을 바이오 컨버전 기술로 6,000배 농축한 성분입니다.</p></div>
+      <div class="glass"><h3>진생펩타이드™</h3><p>인삼에서 추출한 펩타이드에 다섯 가지 펩타이드를 조합했습니다.</p></div>
+      <div class="glass"><h3>림파낙스™</h3><p>500시간 자연 숙성한 발효인삼 추출물로, 윤조에센스 6세대에 담겼습니다.</p></div>
+    </div>
+  </section>
+
+  <section class="sec gift" id="gift">
+    <div class="t"><h2 class="big">마음을 묶는<br>보자기 한 장</h2><p class="lead">소중한 사람과 나누는 순간을 위해 매듭 하나까지 손으로 묶습니다. 올해 홀리데이에는 열두 날의 선물을 담은 어드벤트 캘린더를 함께 준비했습니다.</p><a class="btn" href="product.html?id=advent" data-ar>어드벤트 캘린더 보기</a></div>
+    <img class="a" src="assets/img/gift-stack.jpg" alt="주홍빛 보자기로 포장한 설화수 선물 상자들" loading="lazy">
+    <img class="b" src="assets/img/gift-tie.jpg" alt="흰 매듭 끈으로 선물 상자를 묶는 손" loading="lazy">
+    <img class="c" src="assets/img/gift-white.jpg" alt="흰 비단 보자기로 감싼 상자" loading="lazy">
+  </section>
+
+  <section class="sec" id="bukchon"><div class="house frame">
+    <picture><source media="(max-width:700px)" srcset="assets/img/bukchon-m.jpg"><img src="assets/img/bukchon.jpg" alt="기와지붕과 통유리창이 있는 북촌 플래그십 스토어 외관" loading="lazy"></picture>
+    <div class="notch br"><h2 class="mid">북촌, 설화수의 집</h2>
+      <dl><dt>주소</dt><dd>서울시 종로구 북촌로 47</dd><dt>시간</dt><dd>10:00~19:00, 매주 월요일 휴무</dd><dt>전화</dt><dd>02-762-5743</dd></dl>
+      <a class="tl" href="brand.html" data-ar>브랜드 스토리</a></div>
+  </div></section>
+</main>
+<script src="assets/site.js"></script>
+<script>
+$$('[data-ar]').forEach(a => a.insertAdjacentHTML('beforeend', AR));
+/* hero */
+const S = [
+  ['model', '아름다움의 시작,<br>설화수', '자음생크림 리치', link('cream'), '자음생크림을 든 모델'],
+  ['cream', '층층이 살아나는<br>고밀도 피부', '60년 인삼과학의 정수, 자음생크림', link('cream'), '뚜껑을 연 자음생크림 리치'],
+  ['holiday', '소중한 사람과<br>나누는 순간', 'A Dazzling Holiday Delight', '#gift', '은빛 잎사귀 사이에 놓인 홀리데이 기프트 세트'],
+  ['lip', '컬러를 넘어<br>케어까지', '퍼펙팅 립컬러', link('lip'), '은빛 금속 표면 위의 립스틱과 립오일'],
+  ['mask', '자음생앰플을<br>한 장에', '새로운 자음생앰플마스크', link('ampmask'), '황금빛 앰플이 흐르는 시트 마스크']];
+$('#slides').innerHTML = S.map((s, i) => `<div class="sl"><picture><source media="(max-width:700px)" srcset="${IMG}h-${s[0]}-m.jpg"><img src="${IMG}h-${s[0]}.jpg" alt="${s[4]}"${i ? ' loading="lazy"' : ''}></picture><div class="tx"><h${i ? 2 : 1} class="big">${s[1]}</h${i ? 2 : 1}><p>${s[2]}</p></div></div>`).join('');
+$('#all').textContent = S.length; $('#nx').innerHTML = I.r; $('#go').insertAdjacentHTML('beforeend', AR);
+let h = 0, tm, run = !matchMedia('(prefers-reduced-motion:reduce)').matches;
+function show(i) { h = (i + S.length) % S.length; $$('.sl').forEach((e, k) => e.classList.toggle('on', k === h)); $('#cur').textContent = h + 1; $('#go').href = S[h][3]; clearTimeout(tm); if (run) tm = setTimeout(() => show(h + 1), 6500); $('#pp').innerHTML = run ? I.pause : I.play; $('#pp').ariaLabel = run ? '자동 재생 멈춤' : '자동 재생' }
+$('#nx').onclick = () => show(h + 1); $('#pp').onclick = () => { run = !run; show(h) }; show(0);
+/* pick */
+const K = [['cream', '탄력', 1], ['mist', '윤기'], ['okyong', '모공'], ['overnight', '영양'], ['cleanser', '세안']]; let c = 0;
+$('#its').innerHTML = K.map(k => `<a class="it${k[2] ? ' w' : ''}" href="${link(k[0])}" aria-label="${byId(k[0]).n}"><img src="${IMG}c-${k[0]}.png" alt=""></a>`).join('');
+$('#pl').innerHTML = I.l; $('#pr').innerHTML = I.r;
+function pick(i) { const n = K.length; c = (i + n) % n; $$('.it').forEach((e, k) => { let d = (k - c + n) % n; if (d > n / 2) d -= n; e.dataset.p = d; e.tabIndex = d ? -1 : 0 }); const x = byId(K[c][0]), w = K[c][1]; $$('.ch span').forEach((s, j) => s.textContent = w[j]); $('.info h3').textContent = x.n; $('.info p').textContent = won(x.p) }
+$('#pl').onclick = () => pick(c - 1); $('#pr').onclick = () => pick(c + 1);
+$('#its').addEventListener('click', e => { const a = e.target.closest('.it'); if (a && a.dataset.p !== '0') { e.preventDefault(); pick(c + Number(a.dataset.p)) } }); pick(0);
+/* shelf */
+$('#shelf').insertAdjacentHTML('beforeend', PROG);
+const setShelf = shelf($('#shelf'), P), T = ['전체', '탄력', '윤기', '브라이트닝', '마스크', '선케어'];
+$('#tags').innerHTML = T.map((t, i) => `<button class="pill" aria-pressed="${!i}">${i ? '#' + t : t}</button>`).join('');
+$$('#tags button').forEach((b, i) => b.onclick = () => { $$('#tags button').forEach(o => o.ariaPressed = String(o === b)); setShelf(i ? P.filter(x => x.t.includes(T[i])) : P) });
+$('#season').innerHTML = ['cream', 'overnight'].map(k => { const x = byId(k); return `<a href="${link(k)}"><div><b>${x.n}</b><small>${won(x.p)}</small></div>${AR}<img src="${pic(k)}" alt=""></a>` }).join('');
+</script>
+</body>
+</html>

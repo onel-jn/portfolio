@@ -15,7 +15,7 @@
 | 00 | **Portfolio Main** | Portfolio | 작업물로 이동하는 메인 홈. 폴더·TV·macOS 창 콘셉트의 모션 인터랙션 | [`/index.html`](index.html) |
 | 01 | **MEDIHEAL** | Brand Renewal · Cosmetic | 성분 중심 탐색과 마스크 라인업을 재구성한 브랜드몰 | [`/projects/mediheal`](projects/mediheal) |
 | 02 | **SULWHASOO** | Shopping Mall · Cosmetic | 헤리티지 무드를 유지하며 제품 탐색·장바구니 흐름을 다듬은 쇼핑몰 | [`/projects/sulwhasoo`](projects/sulwhasoo) |
-| 03 | **My Hero Academia** | Media · Animation | 대원미디어 애니메이션 작품 소개 페이지 | [`/projects/my-hero-academia`](projects/my-hero-academia) |
+| 03 | **My Hero Academia** | Promotion · Animation | 시즌 연표와 캐릭터 카드로 작품 세계를 소개하는 프로모션 페이지 콘셉트 | [`/projects/my-hero-academia`](projects/my-hero-academia) |
 | 04 | **Sartu** | Shopping Mall | 작업 준비 중 (이미지 자료만 있음) | [`/projects/sartu`](projects/sartu) |
 
 <br>

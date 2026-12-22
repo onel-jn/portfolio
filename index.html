@@ -52,12 +52,12 @@
     <div class="folder" data-parallax="0.6">
       <div class="f-back"></div>
       <div class="f-papers">
-        <figure class="paper blank" style="--i:1"><span>NEXT<br>PROJECT</span></figure>
+        <figure class="paper" style="--i:1"><img src="projects/my-hero-academia/images/character-1.jpg" alt="" style="object-position:30% 62%"></figure>
         <figure class="paper" style="--i:0"><img src="projects/mediheal/images/web/hero-lab.webp" alt=""></figure>
         <figure class="paper" style="--i:2"><img src="projects/sulwhasoo/assets/img/h-cream.jpg" alt=""></figure>
       </div>
       <a class="f-front" href="#works" aria-label="작업물 폴더 열기">
-        <span class="f-label">WORKS<small>02 projects</small></span>
+        <span class="f-label">WORKS<small>03 projects</small></span>
       </a>
     </div>
 
@@ -131,21 +131,23 @@
           </div>
         </li>
 
-        <li class="tv-item soon">
+        <li class="tv-item" data-href="projects/my-hero-academia/index.html" data-color="#007a53" data-name="MY HERO">
           <div class="tv">
             <span class="ant l"></span><span class="ant r"></span>
             <div class="tv-body">
-              <div class="tv-screen"><canvas class="noise" width="96" height="72"></canvas>
-                <div class="tv-text"><small>CH 03</small><b>NO SIGNAL</b></div>
+              <div class="tv-screen">
+                <img src="projects/my-hero-academia/images/character-1.jpg" alt="" loading="lazy" style="object-position:30% 62%">
+                <div class="tv-text"><small>CH 03</small><b>MY HERO</b></div>
               </div>
-              <div class="tv-panel"><i class="knob"></i><i class="knob k2"></i><i class="grill"></i></div>
+              <div class="tv-panel"><i class="knob"></i><i class="knob k2"></i><i class="grill"></i><i class="sticker green">PLUS<br>ULTRA</i></div>
             </div>
             <span class="leg l"></span><span class="leg r"></span>
           </div>
           <div class="tv-info">
-            <p class="tags"><span>Coming soon</span></p>
-            <h3>다음 프로젝트 준비 중</h3>
-            <p>새 작업물이 이 채널에 곧 송출됩니다.</p>
+            <p class="tags"><span>Promotion</span><span>Animation</span><span>2026</span></p>
+            <h3>나의 히어로 아카데미아 작품 소개</h3>
+            <p>시즌 연표와 캐릭터 카드로 작품 세계를 소개하는 프로모션 페이지 콘셉트</p>
+            <a class="go" href="projects/my-hero-academia/index.html">사이트 보기 <svg viewBox="0 0 20 20"><path d="M6 14 14 6M7 6h7v7"/></svg></a>
           </div>
         </li>
 
@@ -177,7 +179,7 @@
     <div class="finder-intro reveal">
       <p class="eyebrow dark">✳ About</p>
       <h2 class="big" id="finder-t">Design is a bridge<br>between <mark>brand</mark> &amp; <mark class="b">people</mark>.</h2>
-      <p class="lead">브랜드의 무드를 해치지 않으면서, 사용자가 더 쉽게 고르고 담을 수 있도록 화면을 다시 설계하고 직접 구현합니다. 폴더를 더블클릭해 작업물을 열어 보세요.</p>
+      <p class="lead">브랜드의 무드를 해치지 않으면서, 사용자가 더 쉽게 고르고 담을 수 있도록 화면을 다시 설계하고 직접 구현합니다. 폴더를 <span class="pc-only">더블클릭해</span><span class="m-only">눌러</span> 작업물을 열어 보세요.</p>
       <ul class="tools">
         <li style="--c:#e44d26">HTML</li><li style="--c:#2965f1">CSS</li><li style="--c:#e8b500">JS</li><li style="--c:#a259ff">Figma</li><li style="--c:#31a8ff">Ps</li><li style="--c:#ff9a00">Ai</li>
       </ul>
@@ -194,6 +196,7 @@
           <p>즐겨찾기</p>
           <button class="on" data-filter="all">✳ 전체</button>
           <button data-filter="cosmetic">◐ 코스메틱</button>
+          <button data-filter="media">◆ 미디어</button>
           <button data-filter="soon">◌ 준비 중</button>
           <p>태그</p>
           <span><i style="background:#3b82f6"></i>Brand</span>
@@ -204,7 +207,8 @@
             <span class="mini-folder"><img src="projects/mediheal/images/web/brand-set.webp" alt=""></span>mediheal</a></li>
           <li class="fi" data-cat="cosmetic"><a href="projects/sulwhasoo/index.html" data-color="#c4400f" data-name="SULWHASOO">
             <span class="mini-folder"><img src="projects/sulwhasoo/assets/img/p-cream.jpg" alt=""></span>sulwhasoo</a></li>
-          <li class="fi" data-cat="soon"><button data-soon><span class="mini-folder empty"></span>untitled 03</button></li>
+          <li class="fi" data-cat="media"><a href="projects/my-hero-academia/index.html" data-color="#007a53" data-name="MY HERO">
+            <span class="mini-folder"><img src="projects/my-hero-academia/images/character-2.jpg" alt=""></span>my-hero-academia</a></li>
           <li class="fi" data-cat="soon"><button data-soon><span class="mini-folder empty"></span>untitled 04</button></li>
         </ul>
       </div>
@@ -244,6 +248,7 @@
   <span class="dock-sep" aria-hidden="true"></span>
   <a href="projects/mediheal/index.html" data-tip="Mediheal" data-color="#151789" data-name="MEDIHEAL"><span class="app a-proj" style="--bg:#151789">M</span></a>
   <a href="projects/sulwhasoo/index.html" data-tip="Sulwhasoo" data-color="#c4400f" data-name="SULWHASOO"><span class="app a-proj" style="--bg:#c4400f">S</span></a>
+  <a href="projects/my-hero-academia/index.html" data-tip="My Hero Academia" data-color="#007a53" data-name="MY HERO"><span class="app a-proj" style="--bg:#007a53">H</span></a>
 </nav>
 
 <div class="toast" role="status"></div>

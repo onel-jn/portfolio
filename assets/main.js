@@ -24,7 +24,15 @@ setTimeout(() => $$('.hero-title span').forEach(s => s.style.animation = 'none')
 
 /* ── clock ── */
 const clock = $('.mb-clock');
-const tick = () => { const d = new Date(); clock.textContent = d.toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', weekday: 'short' }) + ' ' + d.toLocaleTimeString('ko-KR', { hour: 'numeric', minute: '2-digit' }) };
+const narrow = matchMedia('(max-width: 640px)');
+const tick = () => {
+  const d = new Date(), time = d.toLocaleTimeString('ko-KR', { hour: 'numeric', minute: '2-digit' });
+  // 좁은 화면은 '12.22 (화) 오후 3:12'처럼 짧게
+  clock.textContent = narrow.matches
+    ? `${d.getMonth() + 1}.${d.getDate()} (${d.toLocaleDateString('ko-KR', { weekday: 'short' })}) ${time}`
+    : d.toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', weekday: 'short' }) + ' ' + time;
+};
+narrow.addEventListener('change', tick);
 tick(); setInterval(tick, 15000);
 
 /* ── page transition ── */
@@ -144,6 +152,12 @@ if (noises.length && !reduce) {
     }
     requestAnimationFrame(draw);
   })(0);
+}
+
+/* ── 터치 기기: 마우스 오버 대신 화면 중앙에 온 TV가 켜짐 ── */
+if (!fine) {
+  const tvOn = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('on', e.isIntersecting)), { rootMargin: '-35% 0px -35% 0px' });
+  $$('.tv-item').forEach(t => tvOn.observe(t));
 }
 
 /* ── reveal ── */

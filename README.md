@@ -15,10 +15,11 @@
 | 00 | **Portfolio Main** | Portfolio | 작업물로 이동하는 메인 홈. 폴더·TV·macOS 창 콘셉트의 모션 인터랙션 | [`/index.html`](index.html) |
 | 01 | **IMOXION** | Corporate · Live Site · 2025 | AI 메일 솔루션 SensAI 도입에 맞춰 공식 홈페이지를 새롭게 리뉴얼했습니다. 메인 화면에 SensAI를 중심으로 구성해 새로운 서비스와 브랜드 방향성을 효과적으로 전달하고자 했습니다. (운영 중인 사이트) | [imoxion.com ↗](https://www.imoxion.com/) |
 | 02 | **SARTU** | Fashion · Bag | 기존 공식몰의 구조는 유지하면서 굵은 타이포그래피와 라인 그리드를 활용해 화면을 새롭게 구성했습니다. 브랜드의 개성이 돋보이도록 시각적 요소를 정리하고 전체적인 디자인을 개선했습니다. (메인·SHOP·상품 상세·ABOUT 4페이지) | [`/projects/sartu`](projects/sartu) |
-| 03 | **SULWHASOO** | Shopping Mall · Cosmetic | 설화수 고유의 브랜드 분위기와 헤리티지를 유지하면서, 제품을 보다 편리하게 둘러보고 구매할 수 있도록 상품 탐색부터 장바구니까지의 화면 구성을 개선한 리뉴얼 시안입니다. | [`/projects/sulwhasoo`](projects/sulwhasoo) |
-| 04 | **MEDIHEAL** | Brand Renewal · Cosmetic | 제품 성분과 특징을 쉽게 확인할 수 있도록 탐색 구조를 정리하고, 다양한 마스크 제품 라인업이 돋보이도록 화면 구성을 개선한 브랜드 홈페이지 리뉴얼 시안입니다. | [`/projects/mediheal`](projects/mediheal) |
-| 05 | **My Hero Academia** | Promotion · Animation | 시즌별 주요 정보를 연표 형태로 정리하고 캐릭터 카드를 활용해 주요 인물과 작품 세계관을 소개하는 프로모션 페이지 콘셉트입니다. | [`/projects/my-hero-academia`](projects/my-hero-academia) |
-| 06 | **EPSON LOUNGE** | Corporate · Shopping Mall · 2024 | 한국엡손 공식 온라인몰 엡손 라운지 작업 (운영 중인 사이트, 포트폴리오 메인의 Finder에서 연결) | [epsonlounge.co.kr ↗](https://www.epsonlounge.co.kr/) |
+| 03 | **HAKJISA** | Publishing · Book | 심리·상담·교육 전문 출판사 학지사의 도서 안내 화면을 새롭게 구성한 리뉴얼 시안입니다. 책장과 노트를 모티프로 신간·분야별 도서를 쉽게 찾고, 검색부터 도서 상세까지 자연스럽게 이어지도록 설계했습니다. (메인·도서 목록·도서 상세 3페이지) | [`/projects/hakjisa`](projects/hakjisa) |
+| 04 | **SULWHASOO** | Shopping Mall · Cosmetic | 설화수 고유의 브랜드 분위기와 헤리티지를 유지하면서, 제품을 보다 편리하게 둘러보고 구매할 수 있도록 상품 탐색부터 장바구니까지의 화면 구성을 개선한 리뉴얼 시안입니다. | [`/projects/sulwhasoo`](projects/sulwhasoo) |
+| 05 | **MEDIHEAL** | Brand Renewal · Cosmetic | 제품 성분과 특징을 쉽게 확인할 수 있도록 탐색 구조를 정리하고, 다양한 마스크 제품 라인업이 돋보이도록 화면 구성을 개선한 브랜드 홈페이지 리뉴얼 시안입니다. | [`/projects/mediheal`](projects/mediheal) |
+| 06 | **My Hero Academia** | Promotion · Animation | 시즌별 주요 정보를 연표 형태로 정리하고 캐릭터 카드를 활용해 주요 인물과 작품 세계관을 소개하는 프로모션 페이지 콘셉트입니다. | [`/projects/my-hero-academia`](projects/my-hero-academia) |
+| 07 | **EPSON LOUNGE** | Corporate · Shopping Mall · 2024 | 한국엡손 공식 온라인몰 엡손 라운지 작업 (운영 중인 사이트, 포트폴리오 메인의 Finder에서 연결) | [epsonlounge.co.kr ↗](https://www.epsonlounge.co.kr/) |
 
 <br>
 
@@ -58,6 +59,7 @@ portfolio/
 ├── cases/                  # 실무 사례 (home · tiger · mail · airport · mascot), case.css, img/
 └── projects/
     ├── sartu/              # index · shop · product · about, css/ js/ images/
+    ├── hakjisa/            # index · books · book.html, css/ js/ fonts/ images/
     ├── sulwhasoo/          # index · product · brand · login.html · assets/
     ├── mediheal/           # index.html · css/ · js/ · images/ · fonts/
     └── my-hero-academia/   # index.html · style.css · script.js · images/

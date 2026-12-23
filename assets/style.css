@@ -413,7 +413,7 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
 .mf-mock.epson{background:linear-gradient(135deg,#003399,#1f5fd6)}
 .fi>a:hover .mf-mock,.fi.sel .mf-mock{transform:translateY(-14px) rotate(-4deg)}
 /* 높이가 낮은 노트북 화면: TV 카드가 제목·독과 겹치지 않도록 */
-@media (min-width:761px) and (max-height:940px){
+@media (min-width:761px) and (max-height:1040px){
   .works .pin{padding:118px 0 84px}
   .works-head{top:34px}
   .works-title{font-size:clamp(48px,11vh,140px)}
@@ -423,3 +423,24 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
   .tv-info{padding:14px 16px;margin-top:16px}
   .tv-info p:not(.tags){font-size:13.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 }
+
+/* ───────── 역할 표시 · 엡손 채널 · 낮은 화면 보정 ───────── */
+.tv-info .role:not(.tags){display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:8px;font-size:13px;line-height:1.4;opacity:1;overflow:visible}
+.role b{padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.2);font-size:12px}
+.role.pro b{background:var(--yellow);color:var(--ink)}
+.role span{font-weight:700}
+.role small{width:100%;font-size:12px;opacity:.8}
+.tools li{letter-spacing:-.03em}
+/* TV 이름이 화면 폭 안에 들어오도록 */
+.tv-screen{container-type:inline-size}
+.tv-text b{font-size:min(42px,12.5cqw)!important}
+.tv-screen.epson{background:linear-gradient(135deg,#00226b,#1f5fd6)}
+.tv-item:hover .tv-screen.epson .tv-text,.tv-item.on .tv-screen.epson .tv-text{opacity:1;transform:none}
+/* 낮은 노트북 화면: TV와 설명을 가로로 배치해 독과 겹치지 않게 */
+@media (min-width:761px) and (max-height:820px){
+  .tv-item{width:620px;display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:center}
+  .tv-item:nth-child(odd){margin-bottom:0}
+  .track{align-items:center}
+  .tv-info{margin-top:28px}
+}
+@media(max-width:760px){.dock a[data-ch]{display:none}}

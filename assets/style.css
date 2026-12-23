@@ -492,14 +492,14 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
 
 /* ───────── 그레인 · 번지는 색 ───────── */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.grain{position:fixed;inset:0;z-index:140;pointer-events:none;background:url(img/grain.png) 0 0/170px;opacity:.17}
+.grain{position:fixed;inset:0;z-index:140;pointer-events:none;background:url(img/grain.png) 0 0/170px;opacity:.09}
 .hero::before{background:
   radial-gradient(38vw 34vw at calc(70% + (var(--mx,50%) - 50%)*.25) 26%,rgba(255,111,174,.34),transparent 70%),
   radial-gradient(34vw 30vw at calc(26% - (var(--mx,50%) - 50%)*.2) 62%,rgba(255,216,77,.42),transparent 70%),
   radial-gradient(40vw 36vw at calc(62% + (var(--mx,50%) - 50%)*.3) calc(80% + (var(--my,50%) - 50%)*.2),rgba(110,190,255,.5),transparent 70%),
   radial-gradient(circle at 1px 1px,rgba(20,22,42,.12) 1px,transparent 0) 0 0/26px 26px}
-.case::after,.pan article::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url(img/grain.png) 0 0/170px;opacity:.55}
-.case::after{opacity:.38}
+.case::after,.pan article::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url(img/grain.png) 0 0/170px;opacity:.28}
+.case::after{opacity:.2}
 
 /* 선택 영역처럼 칠해지는 글자 */
 .sel{position:relative;display:inline-block;isolation:isolate;padding:0 .14em;background:none;color:inherit;font-weight:800}

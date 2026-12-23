@@ -30,7 +30,7 @@ function chrome() {
     <nav><a href="#" data-soon>로그인</a><a href="#" data-soon>회원가입</a><a href="#" data-soon class="hide-m">최근 본 도서</a><a href="#" data-soon class="hide-m">고객센터 02) 330-5114</a></nav>
   </div></div>
   <header class="hd"><div class="wrap">
-    <a class="logo" href="index.html" aria-label="학지사 홈"><b>학지사</b><small>책은 영혼을 치유하는<br>약상자</small></a>
+    <a class="logo" href="index.html" aria-label="학지사 홈"><img src="images/logo_gray.png" alt="학지사 깨끗한 마음을 드립니다." width="250" height="68"></a>
     <ul class="gnb">${GNB.map(([m, subs]) => `<li class="${m === curMenu ? 'on' : ''}"><a href="${m === '도서안내' ? 'books.html' : '#'}" ${m === '도서안내' ? '' : 'data-soon'}>${m}</a>
       <div class="sub">${subs.map(s => `<a href="${subHref(s)}" ${SUB_LINK[s] ? '' : 'data-soon'}>${s}</a>`).join('')}</div></li>`).join('')}</ul>
     <div class="hd-act">
@@ -47,7 +47,7 @@ function chrome() {
   document.body.insertAdjacentHTML('beforeend', `
   <footer class="ft"><div class="wrap">
     <div class="top">
-      <div><a class="logo" href="index.html"><b>학지사</b><small>책은 영혼을 치유하는<br>약상자</small></a>
+      <div><a class="logo" href="index.html"><img src="images/logo_gray.png" alt="학지사 깨끗한 마음을 드립니다." width="250" height="68"></a>
         <div class="fam">${['인싸이트', '학지사 뉴논문', '학지사에듀 카운피아', '학지사 메디컬', '캠퍼스북'].map(s => `<a href="#" data-soon>${s}</a>`).join('')}</div></div>
       <nav><a href="#" data-soon>회사소개</a><a href="#" data-soon>이용약관</a><a href="#" data-soon>개인정보취급방침</a><a href="books.html">도서안내</a></nav>
     </div>

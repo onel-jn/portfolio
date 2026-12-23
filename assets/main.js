@@ -122,9 +122,9 @@ function onScroll() {
   const mid = y + 17;
   menubar.classList.toggle('dark', (mid > top && mid < top + works.offsetHeight) || mid > $('.contact').offsetTop);
   // dock 현재 위치
-  const secs = ['#top', '#works', '#finder', '#contact'].map(s => $(s === '#top' ? '.hero' : s));
+  const secs = ['#top', '#works', '#experience', '#finder', '#contact'].map(s => $(s === '#top' ? '.hero' : s));
   let cur = 0; secs.forEach((s, i) => { if (y + vh * .4 >= s.offsetTop) cur = i });
-  dockLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === ['#top', '#works', '#finder', '#contact'][cur] && !a.hasAttribute('data-ch')));
+  dockLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === ['#top', '#works', '#experience', '#finder', '#contact'][cur] && !a.hasAttribute('data-ch')));
   vel = y - lastY; lastY = y;
 }
 // marquee: 스크롤 속도에 따라 빨라지고 방향이 바뀜

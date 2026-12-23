@@ -54,7 +54,7 @@ portfolio/
 │   ├── style.css
 │   ├── main.js
 │   └── fonts/
-├── cases/                  # 실무 사례 (tiger · mail · airport · package), case.css, img/
+├── cases/                  # 실무 사례 (tiger · mail · airport · mascot), case.css, img/
 └── projects/
     ├── sartu/              # index · shop · product · about, css/ js/ images/
     ├── sulwhasoo/          # index · product · brand · login.html · assets/

@@ -483,6 +483,8 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
 .cwin{position:absolute;right:-70px;bottom:44px;width:min(400px,78%);border-radius:14px;overflow:hidden;rotate:-4deg;box-shadow:0 30px 50px -20px rgba(8,30,50,.6);transition:transform .6s var(--spring)}
 .cwin img{height:auto}.case:hover .cwin{transform:translateY(-8px)}
 .cphone.m{left:auto;right:min(290px,56%);margin:0;bottom:-34px;width:118px;padding:5px;border-radius:22px;rotate:5deg}.cphone.m img{border-radius:18px}
-.co.b1,.co.b2,.co.b3{height:auto}.co.b1{width:200px;right:210px;bottom:4px}.co.b2{width:200px;right:-14px;bottom:4px}.co.b3{width:270px;right:72px;bottom:-6px}
-.case:hover .b3{transform:translateY(-12px)}.case:hover .b1{transform:translateX(-10px)}.case:hover .b2{transform:translateX(10px)}
-@media(max-width:900px){.co.b1{right:auto;left:0}.co.b3{right:50%;margin-right:-135px}}
+.cmas{position:absolute;right:120px;bottom:-26px;width:300px;height:auto;filter:drop-shadow(0 20px 20px rgba(110,30,15,.28));transition:transform .6s var(--spring)}
+.cemo{position:absolute;right:-6px;bottom:0;width:170px}.cemo img{width:100%;height:auto}
+.case:hover .cmas{transform:translateY(-10px) rotate(-3deg)}
+@media(max-width:900px){.cmas{right:auto;left:10px;width:250px}.cemo{right:0;width:140px}}
+@media(min-width:901px){.case[href*="mascot"] p{max-width:13em}.cmas{right:112px;width:285px}}

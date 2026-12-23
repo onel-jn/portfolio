@@ -471,3 +471,7 @@ html{overflow-x:clip}
   .act .btn{white-space:nowrap;padding:0 10px}
   .act .btn.pri{grid-column:1/-1}
 }
+/* 책 위 말풍선(제목·가격)이 가로 스크롤 영역 위쪽에서 잘리지 않게: 위 여백을 넉넉히 두고, 늘어난 만큼은 위로 겹쳐 빈 공간이 생기지 않게 함 */
+.shelf-row,.group .shelf-row{padding-top:104px;margin-top:-64px;pointer-events:none}
+.shelf{pointer-events:none}
+.shelf-row>*{pointer-events:auto}

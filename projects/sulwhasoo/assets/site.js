@@ -43,12 +43,12 @@ document.body.insertAdjacentHTML('afterbegin', `<a class="skip" href="#main">본
 <div class="rt"><button class="ic" data-open="find" aria-label="검색">${I.s}</button><a class="ic lg" style="padding:0 10px" href="login.html">로그인</a>
 <button class="ic" data-open="cart" aria-label="장바구니 열기"><span class="cnt">0</span></button></div></header>`);
 const dead = t => `<li><button data-soon>${t}</button></li>`;
-document.body.insertAdjacentHTML('beforeend', (page === 'login' ? `<footer class="ft slim"><p class="copy">© AMOREPACIFIC CORPORATION. All rights reserved.</p></footer>` : `<footer class="ft"><div class="cols">
+document.body.insertAdjacentHTML('beforeend', (page === 'login' ? `<footer class="ft slim"><p class="copy"><b>비공식 시안</b> · 박지안의 개인 포트폴리오로, 설화수 공식 사이트가 아닙니다. 주문·결제·로그인은 동작하지 않습니다.<br>브랜드명·로고·제품 이미지의 권리는 아모레퍼시픽과 각 권리자에게 있습니다.</p></footer>` : `<footer class="ft"><div class="cols">
 <div><p>고객서비스센터 (수신자요금부담)</p><a class="tel" href="tel:0800235454">080-023-5454</a><p>월~금 09:00~18:00</p></div>
 <ul><li><a href="index.html#shelf">전체 제품</a></li><li><a href="index.html#gift">기프트</a></li><li><a href="brand.html">브랜드 스토리</a></li><li><a href="index.html#bukchon">북촌 플래그십 스토어</a></li></ul>
 <ul>${['회사소개', '서비스이용약관', '개인정보처리방침', '영상정보처리방침', '위조품 방지'].map(dead).join('')}</ul>
 <ul>${['Instagram', 'YouTube', 'Facebook', 'Kakao'].map(dead).join('')}</ul></div>
-<img class="word" src="${IMG}logo.svg" alt="" width="896" height="188"><p class="copy">© AMOREPACIFIC CORPORATION. All rights reserved.</p></footer>`) + `
+<img class="word" src="${IMG}logo.svg" alt="" width="896" height="188"><p class="copy"><b>비공식 시안</b> · 박지안의 개인 포트폴리오로, 설화수 공식 사이트가 아닙니다. 주문·결제·로그인은 동작하지 않습니다.<br>브랜드명·로고·제품 이미지의 권리는 아모레퍼시픽과 각 권리자에게 있습니다.</p></footer>`) + `
 <dialog class="drawer menu" id="menu" aria-label="메뉴"><div class="dh"><span></span><button class="ic" data-close aria-label="닫기">${I.x}</button></div>
 ${NAV.map(n => `<a class="m" href="${n[1]}">${n[0]}</a>`).join('')}<a class="m" href="login.html">로그인</a></dialog>
 <dialog class="drawer" id="cart" aria-label="장바구니"><div class="dh">장바구니<button class="ic" data-close aria-label="닫기">${I.x}</button></div><div id="lines"></div>

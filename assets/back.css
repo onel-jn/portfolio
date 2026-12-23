@@ -1,0 +1,15 @@
+/* 작업물 공통: 맨 위 '← Portfolio' 띠. 첫 화면을 지나면 링크가 왼쪽 아래 알약 버튼으로 바뀜 */
+.pf-bar{height:36px;background:#14162a;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;font-size:13px;line-height:1;letter-spacing:0;white-space:nowrap}
+.pf-bar a{display:inline-flex;align-items:center;height:36px;padding-right:12px;color:#fff;font-weight:700;text-decoration:none}
+.pf-bar a:hover{text-decoration:underline;text-underline-offset:4px}
+.pf-bar a:focus-visible{outline:2px solid #fff;outline-offset:-3px}
+.pf-bar span{opacity:.75}
+.pf-bar.float a{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:14;height:44px;padding:0 18px;border-radius:99px;background:#14162a;border:1px solid rgba(255,255,255,.35);box-shadow:0 8px 24px -8px rgba(0,0,0,.5)}
+.pf-bar.float a:focus-visible{outline:3px solid #2a74ea;outline-offset:3px}
+/* 상단 고정 헤더(히어로 아카데미아)가 띠를 덮지 않게 */
+.pf-bar ~ header.bar{position:sticky;top:0;margin-bottom:-64px}
+/* 하단 구매 바(설화수 상품)가 뜨는 좁은 화면에서는 그 위로 */
+@media(max-width:1000px){body:has(.sticky.on) .pf-bar.float a{bottom:calc(88px + env(safe-area-inset-bottom))}}
+/* 맨 아래에서 버튼이 푸터 문구를 가리지 않게 */
+.pf-bar ~ footer:not(.slim){padding-bottom:84px}
+@media print{.pf-bar{display:none}}

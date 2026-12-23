@@ -488,3 +488,7 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
 .case:hover .cmas{transform:translateY(-10px) rotate(-3deg)}
 @media(max-width:900px){.cmas{right:auto;left:10px;width:250px}.cemo{right:0;width:140px}}
 @media(min-width:901px){.case[href*="mascot"] p{max-width:13em}.cmas{right:112px;width:285px}}
+.cwin.flat{width:min(430px,84%);bottom:36px;background:#fff}
+.cai{position:absolute;right:min(370px,68%);bottom:34px;width:88px;padding:17px 19px;border-radius:26px;background:#fff;box-shadow:0 20px 40px -14px rgba(10,30,90,.55);transition:transform .6s var(--spring)}.cai img{height:auto}
+.case:hover .cai{transform:translateY(-10px) rotate(-6deg)}
+@media(min-width:901px){.case[href*="mail"] p,.case[href*="airport"] p{max-width:12.5em}}

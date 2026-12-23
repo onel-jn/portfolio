@@ -594,3 +594,8 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
 .nums{display:flex;gap:28px;margin-top:26px;position:relative;z-index:2}.nums b{font-size:27px;font-weight:800;letter-spacing:-.05em;line-height:1.2;white-space:nowrap}.nums i{display:block;margin-top:4px;font-size:14px;font-weight:500;font-style:normal;letter-spacing:-.02em;opacity:.8}
 @media(min-width:901px){.cases .wide{grid-column:1/-1}.wide .case{height:360px}.wide .case p{max-width:22em}.wide .case .nums{position:absolute;left:30px;bottom:32px;margin:0}.wide .cwin.flat{width:min(610px,48%);right:-40px;bottom:-40px}.wide .case::before{background:radial-gradient(closest-side,rgba(120,110,255,.75),rgba(90,80,230,.2) 60%,transparent);width:60%;top:-40px}}
 @media(max-width:900px){.nums{gap:14px;margin-top:16px}.nums b{font-size:19px}.nums i{font-size:12px}.wide .cwin.flat{bottom:24px}}
+
+/* 실무 카드: 창 폭이 줄어도 이미지가 글을 가리지 않도록 */
+.case>span:first-child,.case h3,.case p{position:relative;z-index:2}
+@media(max-width:900px){.wide .case p{max-width:none}.wide .cwin.flat{top:296px;bottom:auto}}
+@media(min-width:901px) and (max-width:1320px){.case{height:500px}.case p{max-width:none}.wide .case{height:360px}.wide .case p{max-width:20em}}

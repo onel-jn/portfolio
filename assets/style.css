@@ -475,3 +475,14 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
 /* 직함이 한 줄 늘어난 만큼 스킬 카드를 아래로 */
 @media(min-width:901px){.skills{top:auto;bottom:96px}.hero-sub{top:calc(120px + clamp(10px,2vw,30px) + clamp(84px,18.5vw,330px)*.86)}}
 @media(min-width:901px) and (max-width:1180px){.folder{width:44vw}}
+
+/* 사례 카드 4개: 2열 */
+@media(min-width:901px){.cases{grid-template-columns:1fr 1fr}.case{height:400px}.case p{max-width:15em}.case::before{left:78%;top:70px;width:90%}
+  .co.l{left:auto;right:56px;margin:0;bottom:24px;width:290px}.co.s{right:22px;bottom:22px;width:120px}
+  .cphone{left:auto;right:92px;margin:0;bottom:-150px;width:204px}}
+.cwin{position:absolute;right:-70px;bottom:44px;width:min(400px,78%);border-radius:14px;overflow:hidden;rotate:-4deg;box-shadow:0 30px 50px -20px rgba(8,30,50,.6);transition:transform .6s var(--spring)}
+.cwin img{height:auto}.case:hover .cwin{transform:translateY(-8px)}
+.cphone.m{left:auto;right:min(290px,56%);margin:0;bottom:-34px;width:118px;padding:5px;border-radius:22px;rotate:5deg}.cphone.m img{border-radius:18px}
+.co.b1,.co.b2,.co.b3{height:auto}.co.b1{width:200px;right:210px;bottom:4px}.co.b2{width:200px;right:-14px;bottom:4px}.co.b3{width:270px;right:72px;bottom:-6px}
+.case:hover .b3{transform:translateY(-12px)}.case:hover .b1{transform:translateX(-10px)}.case:hover .b2{transform:translateX(10px)}
+@media(max-width:900px){.co.b1{right:auto;left:0}.co.b3{right:50%;margin-right:-135px}}

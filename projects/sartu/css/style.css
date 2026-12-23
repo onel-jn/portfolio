@@ -1,4 +1,4 @@
-@font-face{font-family:"Pretendard";src:url(../fonts/PretendardVariable.woff2) format("woff2-variations");font-weight:45 920;font-display:swap}
+@font-face{font-family:"Pretendard";src:url(../../../assets/fonts/PretendardVariable.woff2) format("woff2-variations");font-weight:45 920;font-display:swap}
 
 :root{
   --bg:#f6f5f1; --ink:#121212; --sub:#6e6a64; --line:#d6d2ca; --tile:#ecebe6; --card:#e2dfd8; --dark:#1b1a18; --sale:#b3471d;

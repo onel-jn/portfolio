@@ -28,17 +28,15 @@ const MOVIES = [
 
 const TAU = Math.PI * 2, clamp = v => Math.max(0, Math.min(1, v));
 
-/* ---------- 이미지: images 폴더에 파일이 있을 때만 표시 ---------- */
+/* ---------- 이미지: images 폴더에 넣고 아래 목록에 파일명을 추가하면 표시 ---------- */
+const IMAGES = ["character-1.jpg", "character-2.jpg", "character-3.jpg", "character-4.jpg", "character-5.jpg", "character-6.jpg"];
 function loadImage(name, alt, done) {
-  const exts = ["jpg", "png", "webp"];
-  (function next(i) {
-    if (i === exts.length) return;
-    const im = new Image();
-    im.alt = alt;
-    im.onload = () => done(im);
-    im.onerror = () => next(i + 1);
-    im.src = `images/${name}.${exts[i]}`;
-  })(0);
+  const file = IMAGES.find(f => f.replace(/\.\w+$/, "") === name);
+  if (!file) return;
+  const im = new Image();
+  im.alt = alt;
+  im.onload = () => done(im);
+  im.src = `images/${file}`;
 }
 const $ = (s, r = document) => r.querySelector(s);
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
@@ -207,7 +205,7 @@ const DRAW = [
 ];
 let playRun = false;
 function playFrame(now) {
-  const dt = Math.min((now - playLast) / 1000, .033); playLast = now;
+  const dt = Math.max(0, Math.min((now - playLast) / 1000, .033)); playLast = now;
   g.save();
   if (shake > 0 && !calm.matches) { shake -= dt * 3; g.translate(rnd(-14, 14) * Math.max(0, shake), rnd(-14, 14) * Math.max(0, shake)); }
   DRAW[mode](dt, calm.matches ? 1 : now / 1000);
@@ -474,7 +472,7 @@ function drawRays(color, t) {
   cx.fill();
 }
 function frame(now) {
-  const dt = Math.min((now - last) / 1000, .033); last = now;
+  const dt = Math.max(0, Math.min((now - last) / 1000, .033)); last = now;
   if (holding) charge = Math.min(1, charge + dt / .9); else charge = Math.max(0, charge - dt * 5);
   btn.style.setProperty("--c", holding ? charge : 0);
   focus.x += (aim.x - focus.x) * .14; focus.y += (aim.y - focus.y) * .14;

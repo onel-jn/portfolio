@@ -1,6 +1,6 @@
 @font-face{font-family:Gasoek;src:url(fonts/gasoek-one-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-024F}
 @font-face{font-family:Gasoek;src:url(fonts/gasoek-one-korean-400-normal.woff2) format("woff2");unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7AF}
-@font-face{font-family:Pretendard;src:url(fonts/PretendardVariable.woff2) format("woff2");font-weight:45 920}
+@font-face{font-family:Pretendard;src:url(../../assets/fonts/PretendardVariable.woff2) format("woff2");font-weight:45 920;font-display:swap}
 :root{
   --main:#007a53; --hot:#e0202b; --sun:#ffd21f; --ink:#13211b; --paper:#f6f8f5; --mist:#cfddd4;
   --page:var(--paper);

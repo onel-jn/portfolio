@@ -53,6 +53,7 @@ portfolio/
 ├── assets/                 # 메인 페이지 전용
 │   ├── style.css
 │   ├── main.js
+│   ├── fx.js              # 물결 글자 · 겹치는 카드 · 스티커 드래그 등
 │   └── fonts/
 ├── cases/                  # 실무 사례 (tiger · mail · airport · mascot), case.css, img/
 └── projects/

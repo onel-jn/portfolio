@@ -71,8 +71,9 @@ let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my;
 if (fine && !reduce) {
   body.classList.add('has-cursor');
   const hoverState = el => {
-    const big = !!el?.closest?.('.tv-item[data-href] .tv, .f-front, .fi>a');
+    const big = !!el?.closest?.('.tv-item[data-href] .tv, .f-front, .fi>a, .case');
     cur.classList.toggle('big', big);
+    cur.classList.toggle('drag', !!el?.closest?.('.stk'));
     cur.classList.toggle('mid', !big && !!el?.closest?.('a, button, .win-bar'));
   };
   addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; hoverState(e.target) }, { passive: true });

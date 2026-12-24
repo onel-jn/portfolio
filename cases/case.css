@@ -233,3 +233,8 @@ mark{background:linear-gradient(transparent 58%,var(--hl) 58%);color:var(--ink);
 .code pre b{color:#7fe0ae;font-weight:400}.code pre u{color:#ffcf7a;text-decoration:none}
 .score{width:max-content;padding:16px 22px}.score b{display:block;font-size:34px;font-weight:800;line-height:1.1;letter-spacing:-.04em;color:var(--t)}
 @media(max-width:860px){.rings,.drops,.codes{grid-template-columns:minmax(0,1fr)}.ring div{width:140px}.ring strong{font-size:42px}}
+/* time of day */
+.tods{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:52px}
+.tod{position:relative;padding-bottom:70px}.tod .win{margin:0}
+.tod .phone{position:absolute;right:-6px;bottom:0;width:132px;padding:5px;border-radius:24px}.tod .phone div{border-radius:19px}
+@media(max-width:860px){.tods{grid-template-columns:minmax(0,1fr);gap:44px}.tod .phone{width:112px;right:0}}

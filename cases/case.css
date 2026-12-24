@@ -180,6 +180,8 @@ mark{background:linear-gradient(transparent 58%,var(--hl) 58%);color:var(--ink);
 @media(max-width:860px){.stage .win.sm{left:-14px;top:170px;width:72%}.stage .aiobj{width:74px;padding:14px;border-radius:22px;right:26px;top:-26px}.steps{grid-template-columns:1fr}.r4{grid-template-columns:1fr 1fr}.r6{grid-template-columns:repeat(3,1fr)}.rnd li{padding:12px;border-radius:18px}.rnd .r3 img{height:64px}.rnd h3 span{display:block;margin:0}.sw button{width:38px;height:38px}.skin{padding:20px 14px}}
 @media(max-width:860px){.bar6{border-radius:14px;padding:12px 6px}.bar6 button span{top:calc(100% + 8px);padding:4px 10px;font-size:14px}}
 .live{margin-top:64px}
+.gd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start;margin-top:28px}.gd img{border-radius:18px;box-shadow:0 24px 50px -30px rgba(20,24,45,.4),0 0 0 1px var(--line)}
+@media(max-width:860px){.gd{grid-template-columns:minmax(0,1fr)}}
 
 /* 메일 환경설정 */
 .sub{margin-top:88px;font-size:24px;font-weight:800;letter-spacing:-.04em;text-align:center}

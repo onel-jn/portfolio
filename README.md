@@ -19,8 +19,7 @@
 | 04 | **HAKJISA** | Publishing · Book | 심리·상담·교육 전문 출판사 학지사의 도서 안내 화면을 새롭게 구성한 리뉴얼 시안입니다. 책장과 노트를 모티프로 신간·분야별 도서를 쉽게 찾고, 검색부터 도서 상세까지 자연스럽게 이어지도록 설계했습니다. (메인·도서 목록·도서 상세 3페이지) | [`/projects/hakjisa`](projects/hakjisa) |
 | 05 | **SULWHASOO** | Shopping Mall · Cosmetic | 설화수 고유의 브랜드 분위기와 헤리티지를 유지하면서, 제품을 보다 편리하게 둘러보고 구매할 수 있도록 상품 탐색부터 장바구니까지의 화면 구성을 개선한 리뉴얼 시안입니다. | [`/projects/sulwhasoo`](projects/sulwhasoo) |
 | 06 | **MEDIHEAL** | Brand Renewal · Cosmetic | 제품 성분과 특징을 쉽게 확인할 수 있도록 탐색 구조를 정리하고, 다양한 마스크 제품 라인업이 돋보이도록 화면 구성을 개선한 브랜드 홈페이지 리뉴얼 시안입니다. | [`/projects/mediheal`](projects/mediheal) |
-| 07 | **My Hero Academia** | Promotion · Animation | 시즌별 주요 정보를 연표 형태로 정리하고 캐릭터 카드를 활용해 주요 인물과 작품 세계관을 소개하는 프로모션 페이지 콘셉트입니다. | [`/projects/my-hero-academia`](projects/my-hero-academia) |
-| 08 | **FORM & COLOR** | Web Tool · Live Site · 2026 | 웹 작업에 자주 쓰는 도구 18가지를 가입 없이 바로 쓸 수 있게 모은 사이트입니다. (기획·디자인 100%, 퍼블리싱·개발은 Claude로 구현) | [FORM-COLOR ↗](https://onel-jn.github.io/FORM-COLOR/) |
+| 07 | **FORM & COLOR** | Web Tool · Live Site · 2026 | 웹 작업에 자주 쓰는 도구 18가지를 가입 없이 바로 쓸 수 있게 모은 사이트입니다. (기획·디자인 100%, 퍼블리싱·개발은 Claude로 구현) | [FORM-COLOR ↗](https://onel-jn.github.io/FORM-COLOR/) |
 
 <br>
 

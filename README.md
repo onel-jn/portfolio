@@ -20,6 +20,7 @@
 | 05 | **SULWHASOO** | Shopping Mall · Cosmetic | 설화수 고유의 브랜드 분위기와 헤리티지를 유지하면서, 제품을 보다 편리하게 둘러보고 구매할 수 있도록 상품 탐색부터 장바구니까지의 화면 구성을 개선한 리뉴얼 시안입니다. | [`/projects/sulwhasoo`](projects/sulwhasoo) |
 | 06 | **MEDIHEAL** | Brand Renewal · Cosmetic | 제품 성분과 특징을 쉽게 확인할 수 있도록 탐색 구조를 정리하고, 다양한 마스크 제품 라인업이 돋보이도록 화면 구성을 개선한 브랜드 홈페이지 리뉴얼 시안입니다. | [`/projects/mediheal`](projects/mediheal) |
 | 07 | **My Hero Academia** | Promotion · Animation | 시즌별 주요 정보를 연표 형태로 정리하고 캐릭터 카드를 활용해 주요 인물과 작품 세계관을 소개하는 프로모션 페이지 콘셉트입니다. | [`/projects/my-hero-academia`](projects/my-hero-academia) |
+| 08 | **FORM & COLOR** | Web Tool · Live Site · 2026 | 색상 팔레트, 그림자, 글자 크기 계산처럼 웹 작업에서 자주 쓰는 도구 18가지를 한곳에 모은 웹 유틸리티입니다. 가입 없이 값을 바꾸며 결과를 바로 확인하고, 완성된 코드를 복사해 쓸 수 있도록 기획하고 디자인했습니다. (기획·디자인 100%, 퍼블리싱·개발은 Claude로 구현) | [FORM-COLOR ↗](https://onel-jn.github.io/FORM-COLOR/) |
 
 <br>
 

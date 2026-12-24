@@ -37,7 +37,7 @@ tick(); setInterval(tick, 15000);
 
 /* ── page transition ── */
 function go(url, { color = '#2a74ea', name = '', x = innerWidth / 2, y = innerHeight / 2, screen } = {}) {
-  if (/^https?:/.test(url) && !url.startsWith(location.origin)) { window.open(url, "_blank", "noopener"); return } // 외부 사이트(실무 작업)는 새 탭
+  if (/^https?:/.test(url) && !url.startsWith(new URL('.', location.href).href)) { window.open(url, "_blank", "noopener"); return } // 포트폴리오 폴더 밖의 사이트는 새 탭 (같은 github.io 주소의 다른 저장소 포함)
   if (body.classList.contains('leaving')) return;
   const w = $('.wipe');
   w.style.setProperty('--wc', color); w.style.setProperty('--wx', x + 'px'); w.style.setProperty('--wy', y + 'px');

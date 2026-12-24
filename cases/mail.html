@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="../assets/icon/apple-touch-icon.png">
 <meta name="description" content="여러 고객사가 매일 쓰는 메일 서비스를 처음 봐도 쉽게 쓸 수 있게 개편한 사례">
 <link rel="preload" href="../assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="case.css?v=dd69783e">
+<link rel="stylesheet" href="case.css?v=ee559d8b">
 </head>
 <body style="--c:#2979ff;--c2:#216cf0;--on:#fff;--t:#1f66e5;--hl:#cfe0ff;--tint:#e6f1ff">
 <main>
@@ -40,6 +40,6 @@ document.querySelector('.sw').onclick=e=>{const b=e.target.closest('button');if(
 // data-g가 같은 탭은 함께 바뀝니다 (개선 전과 채택된 시안 비교)
 document.querySelectorAll('.tabs').forEach(t=>t.onclick=e=>{const b=e.target.closest('button');if(!b)return;const g=t.dataset.g;(g?document.querySelectorAll(`.tabs[data-g="${g}"]`):[t]).forEach(x=>{press(x,x.querySelector(`[data-t="${b.dataset.t}"]`));x.parentNode.querySelectorAll('[data-v]').forEach(v=>v.hidden=v.dataset.v!==b.dataset.t)})});
 </script></main>
-<footer class="end"><p>보기 좋은 화면만큼, 기존 사용자가<br>헤매지 않게 하는 것이 중요했습니다.</p><nav aria-label="다른 사례"><a href="airport.html">다음 사례: 인천국제공항공사</a><a href="../index.html#experience">경력으로 돌아가기</a></nav></footer>
+<footer class="end"><p>보기 좋은 화면만큼, 기존 사용자가<br>헤매지 않게 하는 것이 중요했습니다.</p><nav aria-label="다른 사례"><a href="login.html">다음 사례: 고객사 맞춤 로그인 화면</a><a href="../index.html#experience">경력으로 돌아가기</a></nav></footer>
 </body>
 </html>

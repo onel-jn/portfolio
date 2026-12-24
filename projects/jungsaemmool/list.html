@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>상품목록 | 정샘물뷰티</title>
+<link rel="icon" href="images/logo_JSM.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="../../assets/back.css">
+</head>
+<body>
+<main id="main">
+  <section class="l-hero" id="lh" aria-label="추천 제품">
+    <a class="on" data-slide href="detail.html?id=36" style="--sh:#e6e7e9"><img src="images/sub_top_jsm_01.jpg" alt=""><div><h2>본인의 맑은 결을 살리는<br>내추럴 글로우</h2><p>Essential Skin Nuder Cushion</p></div></a>
+    <a data-slide href="detail.html?id=2249197" style="--sh:#fbd9d8"><img src="images/sub_top_jsm_02.jpg" alt=""><div><h2>공들인 베이스 위,<br>그대로 수채화 컬러링</h2><p>Artist Cushion Blush</p></div></a>
+    <a data-slide href="detail.html?id=2232952" style="--fg:#fff;--sh:#8f1c24"><img src="images/sub_top_jsm_03.jpg" alt=""><div><h2>선명한 컬러와<br>건조함 없는 매트 텍스처</h2><p>NEW CLASSIC Matte Lipstick</p></div></a>
+    <div data-pager="3"></div>
+  </section>
+  <h1 class="skip">상품목록</h1>
+  <nav class="l-br wrap" id="lbr" aria-label="브랜드"></nav>
+  <div class="l-bar wrap">
+    <div class="l-cat" id="lcat" role="group" aria-label="카테고리"></div>
+    <div class="l-sort"><span id="ln" aria-live="polite"></span>
+      <select id="ls" aria-label="정렬"><option value="new">최신순</option><option value="rev">리뷰 많은순</option><option value="best">인기순</option><option value="low">낮은가격</option><option value="high">높은가격</option></select></div>
+  </div>
+  <section class="l-grid wrap" id="lg" aria-label="상품"></section>
+  <div class="l-more"><button class="btn line-btn" id="lm">더보기</button></div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/list.js"></script>
+<script src="../../assets/back.js"></script>
+</body>
+</html>

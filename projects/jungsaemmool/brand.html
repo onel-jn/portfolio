@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>브랜드 스토리 | 정샘물뷰티</title>
+<link rel="icon" href="images/logo_JSM.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="../../assets/back.css">
+</head>
+<body class="dark-hero">
+<main id="main">
+  <section class="b-hero">
+    <img src="images/video_img.jpg" alt="메이크업 아티스트 정샘물, Since 1991">
+    <a class="more" href="https://www.youtube.com/@jungsaemmool" target="_blank" rel="noopener">브랜드 영상 보기</a>
+  </section>
+
+  <section class="sec wrap b-intro">
+    <h1>전문가의 손길이 닿은 것처럼 본연의 아름다움을 이끌어내는 메이크업 아티스트 브랜드</h1>
+    <p>자신의 장점을 잘 관찰하고 더 돋보이게 만들어 있는 그대로의 가장 나다운 아름다움, Youtiful을 완성할 수 있도록 합니다.</p>
+  </section>
+
+  <section class="you wrap">
+    <h2 class="big" data-fit><span>Youtiful</span></h2>
+    <div class="you-g"><p>You + Beautiful</p><img src="images/img_brand_jsm02.jpg" alt="에센셜 물 클렌징 라인"><p>아름다움은 자신에 대한 존중과 믿음에서부터 시작됩니다. Beauty starts from you. Just believe!</p></div>
+  </section>
+
+  <section class="sec wrap key">
+    <div class="key-l"><h2>KEY7<br>Principle</h2>
+      <p>정샘물의 제품들은 메이크업 아티스트 정샘물의 수년간의 노하우와 순수 미술기법에서 직접 고안한 “KEY7” 법칙을 토대로 설계되어, 트렌드를 쫓기보다는 자신만의 아름다움을 발견할 수 있도록 도와드립니다.</p>
+      <div class="key-i"><img src="images/img_brand_jsm04.jpg" alt="아티스트 팔레트"></div></div>
+    <ol id="key"></ol>
+  </section>
+
+  <section class="sec"><div class="wrap sec-hd"><h2 class="tt">Brands</h2></div><div class="four" id="four"></div></section>
+
+  <section class="sec wrap hist" id="hist">
+    <div class="hist-y"><h2 class="tt">History</h2><p class="n" aria-hidden="true">2025</p></div>
+    <div class="hist-l"></div>
+  </section>
+</main>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/history.js"></script>
+<script>
+$$('.more').forEach(a => a.insertAdjacentHTML('beforeend', ICON.arrow));
+$('#key').innerHTML = [
+  ['Thin','Thick','얼굴이 작고 입체적으로 보이게 하는 테크닉'],['Warm','Cool','어려보이게 하는 동안 테크닉'],
+  ['Wet','Dry','오랜 시간 지속되는 롱래스팅 메이크업의 비밀'],['Lost','Found','눈을 크게, 입술은 또렷하게 보이게 하는 기술'],
+  ['Focal Point','','얼굴에 균형감을 주는 방법'],['Simple','Complex','돋보이고 싶은 것을 강조하는 테크닉'],
+  ['Old','New','유행과 개성의 조화로 그 사람만의 스타일 연출']
+].map(([a,b,t]) => `<li><b>${a}${b ? ` <i>&amp;</i> ${b}` : ''}</b><span>${t}</span></li>`).join('');
+$('#four').innerHTML = Object.entries(BRANDS).map(([k,b]) => `<a href="list.html?brand=${k}"><img src="${IMG}${b.land}" alt="" loading="lazy"><div><h3>${b.n}</h3><span class="more">제품 보기${ICON.arrow}</span></div></a>`).join('');
+drawHistory(BRAND_HISTORY);
+</script>
+<script src="../../assets/back.js"></script>
+</body>
+</html>

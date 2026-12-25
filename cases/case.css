@@ -247,3 +247,59 @@ mark{background:linear-gradient(transparent 58%,var(--hl) 58%);color:var(--ink);
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:32px 28px;margin-top:32px}.g2 .win{margin:0}.g2 h4{margin:14px 0 0;font-size:17px;font-weight:700;text-align:center}
 .g4{grid-template-columns:repeat(4,1fr);gap:20px}.g4 .win{border-radius:12px}.g4 .win::before{display:none}.g4 h4{font-size:15px;margin-top:10px}
 @media(max-width:860px){.stage.lg .win.sm{left:-6px;top:200px;width:62%}.stage.lg .phone{left:auto;right:34px;top:150px;width:112px}.fin .tod{padding-bottom:110px}.fin .tod .phone{width:112px;padding:5px;border-radius:24px;right:0}.fin .tod.l .phone{left:0}.fin .tod .phone div{border-radius:19px}.vp{margin-top:-80px}.g2{grid-template-columns:minmax(0,1fr);gap:28px}.g4{grid-template-columns:1fr 1fr;gap:18px 14px}}
+
+/* 메일 사례: 섹션 정보 칩 · 목차 · 문제→화면 연결 */
+.info{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.info span{padding:4px 14px;border-radius:99px;background:#fff;box-shadow:0 0 0 1px var(--line);font-size:14px;font-weight:700;color:var(--sub)}
+.info+.lead{margin-top:14px}
+.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+.toc a,.three .to a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;background:#fff;box-shadow:0 0 0 1px var(--line);font-size:15px;font-weight:700;color:var(--t);transition:background .2s,color .2s}
+.toc a:hover,.three .to a:hover{background:var(--t);color:#fff}
+.three .to{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:14px}
+.three .to a{min-height:36px;padding:0 14px;font-size:14px}
+[id]{scroll-margin-top:24px}
+
+/* 메일 사례: 문제 → 해결 짝 카드 */
+.ps{display:grid;gap:20px;margin:56px 0 0}
+.ps>li{display:grid;grid-template-columns:1fr 44px 1.25fr;align-items:stretch}
+.ps .pb,.ps .sl{position:relative;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto 1fr;column-gap:20px;padding:44px 32px 28px;border-radius:24px}
+.ps .pb{background:#e9ecf2;color:var(--sub)}
+.ps .sl{background:#fff;box-shadow:0 0 0 1px var(--line),0 18px 40px -28px rgba(31,102,229,.45)}
+.ps .k{position:absolute;top:-15px;left:24px;padding:5px 16px;border-radius:99px;font-size:14px;font-weight:700;background:#dfe3ec;color:var(--sub)}
+.ps .sl .k{background:var(--t);color:#fff}
+.ps img{grid-column:2;grid-row:1/4;width:84px;align-self:center}
+.ps .pb img{opacity:.55;filter:grayscale(1)}
+.ps h3{grid-column:1;font-size:19px;font-weight:700;line-height:1.45;color:var(--ink)}
+.ps .pb h3{color:#495064}
+.ps p{grid-column:1;margin-top:6px;font-size:15px;line-height:1.65}
+.ps .sl p{color:var(--sub)}
+.ps .to{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;align-self:end}
+.ps .to a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:99px;background:var(--tint);font-size:14px;font-weight:700;color:var(--t);transition:background .2s,color .2s}
+.ps .to a:hover{background:var(--t);color:#fff}
+.ps .arw{align-self:center;justify-self:center;width:0;height:0;border:9px solid transparent;border-left:12px solid #b7bfd0;margin-left:8px}
+.ps+.lead{margin-top:48px}
+@media(max-width:860px){
+  .ps{gap:28px}.ps>li{grid-template-columns:1fr;row-gap:22px}
+  .ps .arw{border:9px solid transparent;border-top:12px solid #b7bfd0;margin:0 0 -8px}
+  .ps .pb,.ps .sl{padding:40px 22px 24px}.ps img{width:64px}
+}
+
+/* 메일 사례: 스크린샷 위 번호 표시 (아래 01~03 카드와 짝) */
+.anno{position:relative}
+.pin{position:absolute;left:var(--x);top:var(--y);translate:-50% -50%;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--t);color:#fff;font:800 14px/1 "Pretendard",sans-serif;font-style:normal;box-shadow:0 0 0 4px rgba(255,255,255,.9),0 6px 16px -4px rgba(31,102,229,.6);cursor:default;transition:scale .2s}
+.pin::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid var(--t);animation:pinpulse 2.4s ease-out infinite;pointer-events:none}
+@keyframes pinpulse{from{opacity:.7;scale:1}to{opacity:0;scale:1.8}}
+.pin.hl{scale:1.25}
+.pts li{transition:box-shadow .2s}
+.pts li.hl{box-shadow:0 0 0 2px var(--t)}
+@media(max-width:860px){.pin{width:22px;height:22px;font-size:11px;box-shadow:0 0 0 3px rgba(255,255,255,.9)}}
+@media(prefers-reduced-motion:reduce){.pin::after{animation:none;opacity:0}}
+
+/* 메일 사례: 작은 화면 벤토 그리드 */
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.bento li{display:flex;flex-direction:column;padding:16px 16px 24px;border-radius:24px;background:#fff;box-shadow:0 0 0 1px var(--line)}
+.bento li>img{height:280px;object-fit:contain;padding:28px;border-radius:16px;background:var(--soft)}
+.bento h4{margin:18px 8px 0;font-size:18px;font-weight:700}
+.bento p{margin:4px 8px 0;font-size:15px;color:var(--sub)}
+.bento li>div{display:contents}
+@media(max-width:860px){.bento{grid-template-columns:1fr}.bento li>img{height:220px;padding:20px}}

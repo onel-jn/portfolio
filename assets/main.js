@@ -58,7 +58,7 @@ document.addEventListener('click', e => {
 $$('.tv-item[data-href]').forEach(it => {
   const open = e => go(it.dataset.href, { color: it.dataset.color, name: it.dataset.name, ...pt(e), screen: $('.tv-screen', it) });
   $('.tv', it).addEventListener('click', open);
-  $('.go', it).addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); open(e) });
+  $$('.go', it).forEach(a => a.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); go(a.href, { color: it.dataset.color, name: it.dataset.name, ...pt(e), screen: $('.tv-screen', it) }) }));
 });
 
 /* ── toast ── */

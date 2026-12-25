@@ -304,7 +304,7 @@ mark{background:linear-gradient(transparent 58%,var(--hl) 58%);color:var(--ink);
 .bento li>div{display:contents}
 @media(max-width:860px){.bento{grid-template-columns:1fr}.bento li>img{height:220px;padding:20px}}
 /* home: overview stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:48px 0 0;padding:0;list-style:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:48px 0 0;padding:0;list-style:none}
 .stats li{padding:26px 24px;border-radius:20px;background:#fff;box-shadow:0 0 0 1px var(--line)}
 .stats b{display:block;font-size:34px;line-height:1.1;letter-spacing:-.02em;color:var(--t)}
 .stats small{font-size:16px;font-weight:700}
@@ -342,8 +342,8 @@ mark{background:linear-gradient(transparent 58%,var(--hl) 58%);color:var(--ink);
 .ia ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px;color:#4a4f63}
 .ia li.g{margin-top:4px;padding-top:8px;border-top:1px dashed var(--line);color:var(--t);font-weight:700}
 .pages{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 32px;margin:56px 0 0;padding:0;list-style:none}
-@media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.ia{grid-template-columns:repeat(2,1fr)}.aidemo{padding:28px 16px}}
-@media (max-width:600px){.stats b{font-size:22px;white-space:nowrap}.stats li{padding:20px 18px}.pages{grid-template-columns:1fr}.aid-user{max-width:none}.aid-badge{position:static;margin-bottom:16px;width:max-content}.aid-bd{min-height:340px}}
+@media (max-width:900px){.ia{grid-template-columns:repeat(2,1fr)}.aidemo{padding:28px 16px}}
+@media (max-width:600px){.stats{grid-template-columns:1fr;gap:10px}.stats b{font-size:26px;white-space:nowrap}.stats li{padding:20px 18px}.pages{grid-template-columns:1fr}.aid-user{max-width:none}.aid-badge{position:static;margin-bottom:16px;width:max-content}.aid-bd{min-height:340px}}
 /* home: built features */
 .quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:32px;align-items:start;margin-top:28px}
 .q-side{display:grid;gap:28px}

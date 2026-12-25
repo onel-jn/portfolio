@@ -16,8 +16,8 @@
 |---|---|---|---|---|
 | 01 | **IMOXION** | Corporate · Live Site · 2025 | AI 메일 솔루션 SensAI 도입에 맞춰 공식 홈페이지를 새롭게 리뉴얼했습니다. 메인 화면에 SensAI를 중심으로 구성해 새로운 서비스와 브랜드 방향성을 효과적으로 전달하고자 했습니다. (운영 중인 사이트) | [imoxion.com ↗](https://www.imoxion.com/) |
 | 02 | **SARTU** | Fashion · Bag | 기존 공식몰의 구조는 유지하면서 굵은 타이포그래피와 라인 그리드를 활용해 화면을 새롭게 구성했습니다. 브랜드의 개성이 돋보이도록 시각적 요소를 정리하고 전체적인 디자인을 개선했습니다. (메인·SHOP·상품 상세·ABOUT 4페이지) | [`/projects/sartu`](projects/sartu) |
-| 03 | **MEDIMO** | Web App · Live Site · 2026 | 22개 단원, 약 2,200개 의학용어를 개념 학습부터 카드 암기, 객관식, 철자 쓰기, 용어 조립, 단원 평가까지 6단계로 익히는 모바일 중심 학습 웹앱입니다. (기획·디자인 100%, 퍼블리싱·개발 80%) | [medimo ↗](https://onel-jn.github.io/medimo/) · [사례](cases/medimo.html) |
-| 04 | **FORM & COLOR** | Web Tool · Live Site · 2026 | 색상, 그림자, 글자 크기 등 웹 작업에 필요한 18가지 유틸리티를 한곳에 모은 웹 도구입니다. 별도 가입 없이 값을 조정하고 결과를 바로 확인할 수 있습니다. (기획·디자인 100%, 퍼블리싱·개발) | [FORM-COLOR ↗](https://onel-jn.github.io/FORM-COLOR/) |
+| 03 | **MEDIMO** | Web App · Live Site · 2026 | 22개 단원, 약 2,200개 의학용어를 개념 학습부터 카드 암기, 객관식, 철자 쓰기, 용어 조립, 단원 평가까지 6단계로 익히는 모바일 중심 학습 웹앱입니다. (기획·디자인 100%, 퍼블리싱 80%, 개발 20%) | [medimo ↗](https://onel-jn.github.io/medimo/) · [사례](cases/medimo.html) |
+| 04 | **FORM & COLOR** | Web Tool · Live Site · 2026 | 색상, 그림자, 글자 크기 등 웹 작업에 필요한 18가지 유틸리티를 한곳에 모은 웹 도구입니다. 별도 가입 없이 값을 조정하고 결과를 바로 확인할 수 있습니다. (기획·디자인 100%) | [FORM-COLOR ↗](https://onel-jn.github.io/FORM-COLOR/) |
 | 05 | **EPSON LOUNGE** | Corporate · Shopping Mall · 2024 | 한국엡손 공식 온라인몰 엡손 라운지 작업 (운영 중인 사이트) | [epsonlounge.co.kr ↗](https://www.epsonlounge.co.kr/) |
 
 ## More Renewal Concepts
@@ -74,8 +74,7 @@ portfolio/
     ├── hakjisa/            # index · books · book.html, css/ js/ fonts/ images/
     ├── sulwhasoo/          # index · product · brand · login.html · assets/
     ├── mediheal/           # index.html · css/ · js/ · images/ · fonts/
-    ├── jungsaemmool/       # index · list · detail · brand · artist.html, css/ js/ images/
-    └── my-hero-academia/   # index.html · style.css · script.js · images/
+    └── jungsaemmool/       # index · list · detail · brand · artist.html, css/ js/ images/
 ```
 
 ## 로컬에서 보기

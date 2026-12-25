@@ -6,7 +6,7 @@ const isNuder = P.id === 36;
 /* 상세페이지 첫 화면의 큰 글자 */
 const WORD = { 36: 'nuder', 2265905: 'luminous', 2263015: 'volume', 2131017: 'mool', 2261630: 'mool mist', 2232952: 'classic', 2232953: 'classic', 2257185: 'prep pad' }[P.id]
   || { BASE: 'base', LIP: 'lip', EYE: 'eye', SKINCARE: 'skincare', 'TOOL&ACC': 'tool', MEN: 'men', HAIR: 'hair' }[P.c];
-const CUT = { 36: 'cut/cushion.png', 2261630: 'cut/mist.png', 2232952: 'cut/lipstick.png', 2257185: 'cut/prep.png' }[P.id];
+const CUT = { 36: 'cut/cushion.png', 2261630: 'cut/mist.png', 2232952: 'cut/lipstick.png', 2257185: 'cut/prep.webp' }[P.id];
 const gal = [[P.img, P.pos], ...(P.g || []).map(x => x.split('|'))];
 const rel = [...PRODUCTS.filter(p => p.id !== P.id && !p.s && (isNuder ? /쿠션/.test(p.n) && p.c === 'BASE' && !/리필용/.test(p.n) : p.c === P.c)), ...PRODUCTS.filter(p => p.best && p.id !== P.id && p.c !== P.c && !p.s)].slice(0, 4);
 

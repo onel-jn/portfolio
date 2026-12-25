@@ -369,7 +369,7 @@ mark{background:linear-gradient(transparent 58%,var(--hl) 58%);color:var(--ink);
 .tops img{display:block;width:100%;height:auto;border-radius:14px}
 @media (max-width:900px){.evo{grid-template-columns:1fr;gap:40px}.evo li+li::before{content:"↓";left:50%;top:-34px}.olds{grid-template-columns:repeat(2,1fr)}}
 /* medimo */
-.md-phone{padding:6px;border-radius:30px;background:linear-gradient(120deg,#555b6e,#14161f 22%,#0b0c12 80%,#6b7185);box-shadow:0 30px 50px -22px rgba(20,24,45,.45)}
+.md-phone{align-self:start;padding:6px;border-radius:30px;background:linear-gradient(120deg,#555b6e,#14161f 22%,#0b0c12 80%,#6b7185);box-shadow:0 30px 50px -22px rgba(20,24,45,.45)}
 .md-phone img{display:block;width:100%;height:auto;border-radius:24px}
 .md-live{display:inline-block;margin-top:26px;padding:12px 24px;border-radius:99px;background:#4b8dff;color:#fff;font-weight:700;justify-self:start;align-self:start}
 .md-art .md-phone{position:absolute;width:230px}
@@ -384,7 +384,7 @@ mark{background:linear-gradient(transparent 58%,var(--hl) 58%);color:var(--ink);
 .md-feat{display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:center;margin-top:72px}
 .md-feat.rev{grid-template-columns:1fr 440px}
 .md-feat.rev>:first-child{order:2}
-.md-pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.md-pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
 .md-pair .md-phone:last-child{margin-top:48px}
 .md-tag{display:inline-block;padding:5px 12px;border-radius:99px;background:var(--tint);color:var(--t);font-size:13px;font-weight:700}
 .md-feat h3{font-size:clamp(22px,2.4vw,28px);font-weight:800;letter-spacing:-.03em;line-height:1.35;margin:14px 0 12px}

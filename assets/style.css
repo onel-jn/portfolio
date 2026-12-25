@@ -633,3 +633,4 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
 /* 세로가 긴 화면: 남는 높이에 맞춰 폴더를 키우고 조금 내려 아래 여백과 균형을 맞춤 */
 @media(min-width:901px){.folder{margin-top:calc(clamp(84px,18.5vw,330px)*-.1 + clamp(0px,(100svh - 1000px)*.3,130px))}}
 @media(min-width:1181px){.folder{width:max(560px,min(calc(560px + clamp(0px,(100svh - 1000px)*.4,140px)),100vw - 760px))}}
+.role span.tight{letter-spacing:-.04em}

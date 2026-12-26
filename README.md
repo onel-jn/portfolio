@@ -66,7 +66,7 @@ portfolio/
 ├── assets/                 # 메인 페이지 전용
 │   ├── style.css
 │   ├── main.js
-│   ├── fx.js              # 물결 글자 · 겹치는 카드 · 스티커 드래그 등
+│   ├── fx.js              # 제목 하이라이트 · 카드 기울기 · 스킬 스티커 정렬 등
 │   └── fonts/
 ├── cases/                  # 사례 페이지 (home · airport · mail · tiger · login · mascot · medimo), case.css, img/
 └── projects/

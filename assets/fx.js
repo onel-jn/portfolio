@@ -45,13 +45,31 @@
     });
     /* 강점 카드 색 번짐이 커서를 따라감 */
     arts.forEach(a => a.addEventListener('pointermove', e => { const r = a.getBoundingClientRect(); a.style.setProperty('--bx', (e.clientX - r.left) / r.width * 2 - 1); a.style.setProperty('--by', (e.clientY - r.top) / r.height * 2 - 1) }));
-    /* 스티커: 끌고 던지기 */
+    /* 스티커: 끌어서 같은 줄 안에서 순서 바꾸기 — 놓으면 제자리로 정리 */
+    const drop = (s, cx, cy) => {
+      const list = s.parentElement, items = [...list.children];
+      const first = new Map(items.map(el => [el, el.getBoundingClientRect()]));
+      const lr = list.getBoundingClientRect();
+      let best = null, bd = Infinity;
+      items.forEach(el => { if (el === s) return; const r = first.get(el), d = Math.hypot(cx - (r.left + r.width / 2), cy - (r.top + r.height / 2)); if (d < bd) { bd = d; best = el } });
+      items.forEach(el => el.style.animation = 'none'); // 다시 넣을 때 떨어지는 등장 효과가 반복되지 않게
+      if (best && cx > lr.left - 60 && cx < lr.right + 60 && cy > lr.top - 16 && cy < lr.bottom + 16) {
+        const r = first.get(best);
+        list.insertBefore(s, cx > r.left + r.width / 2 ? best.nextSibling : best);
+      }
+      s.style.setProperty('--dx', '0px'); s.style.setProperty('--dy', '0px'); s.style.removeProperty('--r');
+      items.forEach(el => {
+        const a = first.get(el), b = el.getBoundingClientRect(), dx = a.left - b.left, dy = a.top - b.top;
+        if (Math.abs(dx) + Math.abs(dy) < 1) return;
+        el.animate([{ transform: `translate(${dx}px,${dy}px)` }, { transform: 'none' }], { duration: 480, easing: 'cubic-bezier(.2,1.25,.4,1)' });
+      });
+    };
     $$('.stk').forEach(s => {
-      let x = 0, y = 0, sx, sy, vx = 0, vy = 0, on = false;
+      let x = 0, y = 0, sx, sy, on = false;
       const put = () => { s.style.setProperty('--dx', x + 'px'); s.style.setProperty('--dy', y + 'px') };
-      s.addEventListener('pointerdown', e => { on = true; sx = e.clientX - x; sy = e.clientY - y; vx = vy = 0; s.setPointerCapture(e.pointerId); s.classList.add('held'); e.preventDefault() });
-      s.addEventListener('pointermove', e => { if (!on) return; const nx = e.clientX - sx, ny = e.clientY - sy; vx = nx - x; vy = ny - y; x = nx; y = ny; put(); s.style.setProperty('--r', clamp(vx, -22, 22) + 'deg') });
-      const up = () => { if (!on) return; on = false; vx = clamp(vx, -9, 9); vy = clamp(vy, -9, 9); s.classList.remove('held'); (function glide() { if (on || Math.abs(vx) + Math.abs(vy) < .4) return; x += vx *= .92; y += vy *= .92; put(); requestAnimationFrame(glide) })() };
+      s.addEventListener('pointerdown', e => { on = true; x = y = 0; sx = e.clientX; sy = e.clientY; s.setPointerCapture(e.pointerId); s.classList.add('held'); e.preventDefault() });
+      s.addEventListener('pointermove', e => { if (!on) return; const nx = e.clientX - sx, ny = e.clientY - sy; s.style.setProperty('--r', clamp(nx - x, -22, 22) + 'deg'); x = nx; y = ny; put() });
+      const up = e => { if (!on) return; on = false; s.classList.remove('held'); drop(s, e.clientX, e.clientY) };
       s.addEventListener('pointerup', up); s.addEventListener('pointercancel', up);
     });
     /* 눈동자 */

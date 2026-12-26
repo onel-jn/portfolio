@@ -663,3 +663,14 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
 @media(max-width:1100px){.stack{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.stack{grid-template-columns:1fr}.pan article{min-height:0}}
 .prof{padding-top:clamp(60px,7vw,100px)}
+/* 강점 카드: 실무 카드 아래, 같은 폭으로 크게 + 배경색은 카드마다 한 가지 */
+.exp .stack{max-width:1320px;margin:20px auto 0;gap:20px}
+.pan article{min-height:360px;padding:34px 32px;border-radius:32px;background:#fff}
+.pan article::before{inset:0;background:radial-gradient(70% 80% at 100% 0%,var(--a),transparent 70%);opacity:.32}
+.pan article::after{opacity:.12}
+.pan-n{font-size:28px}.pan-n span{font-size:14px}
+.pan h3{margin-top:22px;font-size:clamp(26px,2.3vw,34px)}
+.pan-b{margin-top:16px;font-size:16px}
+.pan-i{right:24px;top:24px;width:62px}
+.p1{--a:#ff9d5c}.p2{--a:#4fc3f7}.p3{--a:#b388ff}.p4{--a:#5aa0ff}
+@media(max-width:620px){.pan article{min-height:0;padding:28px 24px}.pan-i{width:72px}}

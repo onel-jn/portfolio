@@ -192,9 +192,10 @@ svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-l
 .tags span{font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.16)}
 .tv-info h3{font-size:clamp(18px,1.5vw,22px);font-weight:700;letter-spacing:-.03em}
 .tv-info p:not(.tags){font-size:15px;opacity:.8;margin-top:4px}
-.go{display:inline-flex;align-items:center;gap:6px;margin-top:16px;padding:10px 18px;border-radius:99px;background:#fff;color:var(--navy);font-weight:700;font-size:15px;transition:gap .3s var(--spring),background .2s}
-.go svg{width:18px;height:18px;stroke-width:2}
-.go:hover{gap:12px;background:var(--yellow)}
+.go{display:inline-flex;align-items:center;gap:6px;margin-top:16px;padding:10px 18px;border-radius:99px;background:#fff;color:var(--navy);font-weight:700;font-size:15px;transition:background .2s}
+.go svg{width:18px;height:18px;stroke-width:2;transition:transform .3s var(--spring)}
+/* 호버 때 버튼 너비가 바뀌면 옆 버튼이 줄바꿈되며 카드가 흔들리므로 화살표만 이동 */
+.go:hover{background:var(--yellow)}.go:hover svg{transform:translateX(4px)}
 .soon .tv-info{opacity:.7}
 
 @media(max-width:760px){

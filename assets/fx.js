@@ -6,13 +6,13 @@
   /* 물결 글자: 스크롤로 흐르고, 휠을 빨리 굴릴수록 크게 출렁임 */
   const svg = $('.wave'), path = $('#wv'), tp = $('.wave textPath');
   const unit = '<tspan>UXUI부터</tspan> ✳ <tspan class="c1">웹디자인</tspan> ✳ <tspan>퍼블리싱까지</tspan> ✳ <tspan class="c2">한 흐름으로</tspan> ✳ ';
-  tp.innerHTML = unit.repeat(4);
+  if (tp) tp.innerHTML = unit.repeat(4);
   let amp = 52, last = scrollY, shown = false;
   const draw = a => {
     let d = `M-400 170`; for (let i = 0; i < 6; i++) d += i ? ` T ${-400 + (i + 1) * 440} 170` : ` Q -180 ${170 - a * 2} 40 170`;
     path.setAttribute('d', d);
   };
-  draw(amp);
+  if (path) draw(amp);
 
   const pans = $$('.pan'), arts = pans.map(p => $('article', p));
   function onScroll() {
@@ -27,7 +27,7 @@
   }
   addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); onScroll();
 
-  new IntersectionObserver(e => { const was = shown; shown = e[0].isIntersecting; if (shown && !was) { last = scrollY; flow() } }, { rootMargin: '80px' }).observe(svg);
+  if (svg) new IntersectionObserver(e => { const was = shown; shown = e[0].isIntersecting; if (shown && !was) { last = scrollY; flow() } }, { rootMargin: '80px' }).observe(svg);
   let drift = 0;
   function flow() {
     const v = Math.abs(scrollY - last); last = scrollY; drift += reduce ? 0 : .6;

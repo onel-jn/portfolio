@@ -675,3 +675,5 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
 .p1{--a:#ff9d5c}.p2{--a:#4fc3f7}.p3{--a:#b388ff}.p4{--a:#5aa0ff}
 @media(max-width:620px){.pan article{min-height:0;padding:28px 24px}.pan-i{width:72px}}
 .exp .cv{margin-top:clamp(48px,5vw,72px)}.exp .cv+.jobs{margin-top:20px}
+.exp-more{padding-top:0;padding-bottom:clamp(80px,9vw,140px)}.exp-more .cv{margin-top:0}
+@media(min-width:901px){.finder-sec{padding-inline:max(var(--side),calc((100% - 1320px)/2))}}

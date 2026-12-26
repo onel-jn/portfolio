@@ -40,6 +40,6 @@ document.querySelectorAll('.tabs').forEach(t=>t.onclick=e=>{const b=e.target.clo
 // 화면 위 번호와 아래 01~03 카드를 함께 강조합니다
 document.querySelectorAll('.anno').forEach(a=>{const pts=a.closest('section').querySelector('.pts');if(!pts)return;const pins=[...a.querySelectorAll('.pin')],cards=[...pts.children];const hl=(i,on)=>{pins[i]?.classList.toggle('hl',on);cards[i]?.classList.toggle('hl',on)};[pins,cards].forEach(list=>list.forEach((el,i)=>{el.addEventListener('pointerenter',()=>hl(i,true));el.addEventListener('pointerleave',()=>hl(i,false))}))});
 </script></main>
-<footer class="end"><p>보기 좋은 화면만큼, 기존 사용자가<br>헤매지 않게 하는 것이 중요했습니다.</p><nav aria-label="다른 사례"><a href="login.html">다음 사례: 고객사 맞춤 로그인 화면</a><a href="../index.html#experience">경력으로 돌아가기</a></nav></footer>
+<footer class="end"><p>보기 좋은 화면만큼, 기존 사용자가<br>헤매지 않게 하는 것이 중요했습니다.</p><nav aria-label="다른 사례"><a href="airport.html">다음 사례: 인천국제공항공사</a><a href="../index.html#experience">경력으로 돌아가기</a></nav></footer>
 </body>
 </html>

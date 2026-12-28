@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>네이버 메인 리뉴얼 시안</title>
+<meta name="description" content="네이버 메인을 초록창과 하루 시간대 중심으로 다시 구성한 포트폴리오 시안">
+<link rel="icon" href="../../assets/icon/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/icon/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="../../assets/back.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<div id="shell"></div>
+<main id="main">
+  <h1 class="vh">네이버 홈</h1>
+  <nav class="under" aria-label="고정한 서비스"><ul id="pins" class="in"></ul></nav>
+
+  <div class="in cols">
+    <div class="col">
+      <section class="box" id="news">
+        <div class="hrow"><h2>뉴스</h2><div id="ntabs" class="tabs" role="tablist" aria-label="뉴스 분야"></div><span class="note">시안용 예시 제목</span></div>
+        <ul id="nlist" role="tabpanel" aria-label="기사 제목"></ul>
+        <div class="hrow sub"><h3>구독한 언론사 <span id="subn"></span></h3><a class="more" href="newsstand.html">모두 보기</a></div>
+        <ul id="subs" class="logos"></ul>
+      </section>
+
+      <section class="box" id="now">
+        <div class="hrow"><h2>지금 쓰기 좋은 것</h2><div id="dtabs" class="tabs" role="tablist" aria-label="하루 시간대"></div></div>
+        <div id="day" role="tabpanel"></div>
+      </section>
+
+      <section class="box" id="shopping">
+        <div class="hrow"><h2>많이 찾는 상품</h2><div id="uses" class="tabs"></div></div>
+        <ul id="shop" class="shop"></ul>
+      </section>
+    </div>
+
+    <aside class="col" aria-label="로그인, 날씨, 내 일정, 증시">
+      <section class="box" id="login" aria-label="로그인"></section>
+
+      <section class="box" id="weather"></section>
+
+      <section class="box" id="mine">
+        <div class="hrow"><h2 id="cal-t" aria-live="polite"></h2><div class="mv"><button type="button" id="cal-now">오늘</button><button type="button" data-mv="-1" aria-label="이전 달"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button type="button" data-mv="1" aria-label="다음 달"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
+        <div id="cal"></div>
+        <div class="ph"><h3 id="plan-t"></h3><span id="plan-n" class="note"></span></div>
+        <ul id="plans" class="todo"></ul>
+        <form id="plan-f"><input id="plan-i" maxlength="40" placeholder="할 일을 적어 주세요" aria-label="할 일" autocomplete="off"><button>추가</button></form>
+      </section>
+
+      <section class="box" id="stocks"></section>
+
+      <section class="box" id="memos">
+        <div class="hrow"><h2>메모</h2><span id="memo-n" class="note"></span></div>
+        <form id="memo-f"><textarea id="memo" rows="1" maxlength="200" placeholder="메모를 적어 주세요" aria-label="메모"></textarea><button type="button" id="memo-x" hidden>취소</button><button id="memo-s">저장</button></form>
+        <ul id="memo-l"></ul>
+      </section>
+    </aside>
+  </div>
+
+  <div class="in"><section class="box" id="services">
+    <div class="hrow"><h2>전체 서비스</h2></div>
+    <ul id="all"></ul>
+  </section></div>
+</main>
+<dialog id="pin-dlg" class="dlg wide" aria-labelledby="pe-h"><h2 id="pe-h">전체 서비스 <span id="pe-n"></span></h2><div id="pe-list"></div><div class="dfoot"><span>10개까지 고를 수 있습니다</span><button class="btn" data-close>저장</button></div></dialog>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+<script src="../../assets/back.js"></script>
+</body>
+</html>

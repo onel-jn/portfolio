@@ -175,12 +175,27 @@ const drop = () => { drag = null; win.classList.remove('dragging') };
 wbar.addEventListener('pointerup', drop); wbar.addEventListener('pointercancel', drop);
 $('.lights .g').addEventListener('click', () => { dx = dy = 0; win.style.setProperty('--dx', '0px'); win.style.setProperty('--dy', '0px') });
 
+// 폴더가 9개를 넘으면 창 안에서 스크롤 (다음 줄이 살짝 보이는 높이로 자른다)
+const grid = $('.win-grid'), wbody = $('.win-body');
+const more = () => wbody.classList.toggle('more', grid.scrollHeight - grid.clientHeight - grid.scrollTop > 8);
+const fitGrid = () => {
+  const vis = $$('.fi:not(.hide)'), over = vis.length > 9;
+  grid.classList.toggle('scroll', over);
+  const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+  const next = over && vis[Math.floor(9 / cols) * cols];
+  grid.style.maxHeight = next ? next.offsetTop + 36 + 'px' : '';
+  more();
+};
+grid.addEventListener('scroll', more, { passive: true });
+addEventListener('resize', fitGrid); addEventListener('load', fitGrid); fitGrid();
+
 // 사이드바 필터
 $$('.win-side button').forEach(b => b.addEventListener('click', () => {
   $$('.win-side button').forEach(x => x.classList.toggle('on', x === b));
   const f = b.dataset.filter; let n = 0;
   $$('.fi').forEach(fi => { const show = f === 'all' || fi.dataset.cat === f; fi.classList.toggle('hide', !show); n += show });
   $('.win-status .count').textContent = n + '개 항목';
+  grid.scrollTop = 0; fitGrid();
 }));
 // 클릭 = 선택, 더블클릭 = 열기 (터치·키보드는 바로 열기)
 $$('.fi').forEach(fi => {

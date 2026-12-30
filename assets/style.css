@@ -684,3 +684,4 @@ mark.b{background:linear-gradient(transparent 55%,var(--sky) 55%)}
   .cases.bento li:not(.wide) .lgc .l2{right:auto;left:-20px;bottom:40px;width:56%}
   .cases.bento li:not(.wide) .lgc .cphone.m{display:none}
 }
+.sticker.food{background:#c8412b;color:#fff;font-size:10px;letter-spacing:.04em}

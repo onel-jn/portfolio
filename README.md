@@ -18,7 +18,8 @@
 | 02 | **SARTU** | Fashion · Bag | 기존 공식몰의 구조는 유지하면서 굵은 타이포그래피와 라인 그리드를 활용해 화면을 새롭게 구성했습니다. 브랜드의 개성이 돋보이도록 시각적 요소를 정리하고 전체적인 디자인을 개선했습니다. (메인·SHOP·상품 상세·ABOUT 4페이지) | [`/projects/sartu`](projects/sartu) |
 | 03 | **MEDIMO** | Web App · Live Site · 2026 | 22개 단원, 약 2,200개 의학용어를 개념 학습부터 카드 암기, 객관식, 철자 쓰기, 용어 조립, 단원 평가까지 6단계로 익히는 모바일 중심 학습 웹앱입니다. (기획·디자인 100%, 퍼블리싱 80%, 개발 20%) | [medimo ↗](https://onel-jn.github.io/medimo/) · [사례](cases/medimo.html) |
 | 04 | **FORM & COLOR** | Web Tool · Live Site · 2026 | 색상, 그림자, 글자 크기 등 웹 작업에 필요한 18가지 유틸리티를 한곳에 모은 웹 도구입니다. 별도 가입 없이 값을 조정하고 결과를 바로 확인할 수 있습니다. (기획·디자인 100%) | [FORM-COLOR ↗](https://onel-jn.github.io/FORM-COLOR/) |
-| 05 | **EPSON LOUNGE** | Corporate · Shopping Mall · 2024 | 한국엡손 공식 온라인몰 엡손 라운지 작업 (운영 중인 사이트) | [epsonlounge.co.kr ↗](https://www.epsonlounge.co.kr/) |
+| 05 | **RECIPE** | Web App · Live Site · 2026 | 직접 만들어 본 레시피 49개와 요리 글 25편을 모은 요리 노트입니다. 날짜별 추천 메뉴, 집에 있는 재료로 찾기, 분량 조절, 제철 달력, 장보기 목록 복사를 넣었습니다. (기획·디자인 100%) | [recipe ↗](https://recipe.onel-pkjn.workers.dev/) |
+| 06 | **EPSON LOUNGE** | Corporate · Shopping Mall · 2024 | 한국엡손 공식 온라인몰 엡손 라운지 작업 (운영 중인 사이트) | [epsonlounge.co.kr ↗](https://www.epsonlounge.co.kr/) |
 
 ## More Renewal Concepts
 
@@ -38,7 +39,7 @@ TV 섹션에서는 빠지고, 메인 페이지 Finder 폴더에서 볼 수 있�
 [`/index.html`](index.html) — 작업물로 이동하는 메인 홈. 폴더·TV·macOS 창 콘셉트의 모션 인터랙션
 
 - **Folder** — 첫 화면의 파란 폴더가 마우스 오버·스크롤에 열리며 작업 썸네일이 펼쳐짐
-- **TV Channel** — 대표 작업 5개를 담은 레트로 TV. 마우스 휠을 내리면 TV가 가로로 흘러가고 채널 번호가 바뀜 (세로 스크롤 → 가로 이동)
+- **TV Channel** — 대표 작업 6개를 담은 레트로 TV. 마우스 휠을 내리면 TV가 가로로 흘러가고 채널 번호가 바뀜 (세로 스크롤 → 가로 이동)
 - **Page Transition** — TV를 누르면 브라운관이 꺼지는 연출 후 브랜드 컬러 원이 퍼지며 해당 사이트로 이동
 - **macOS UI** — 실시간 시계가 있는 메뉴바, 근접 확대되는 Dock, 드래그로 옮기는 Finder 창
 - **Glass & Motion** — 글라스모피즘 카드, 마우스 패럴랙스, 글자 드롭·흩어짐, 스크롤 속도에 반응하는 마키
